@@ -664690,6 +664690,499 @@
           "reason": "PUSH_WEBHOOK_URL not configured"
         }
       ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "3D Generation",
+      "magnitude": 5.1,
+      "severity_label": "强趋势震荡",
+      "payload_json": {
+        "hotspot": {
+          "topic": "3D Generation",
+          "title": "3D Generation 出现强趋势震荡",
+          "magnitude": 5.1,
+          "severity_label": "强趋势震荡",
+          "summary": "3D Generation 在当前窗口内出现 0 条论文信号和 3 个 GitHub 项目信号，来源覆盖 repo，系统判定为强趋势震荡。",
+          "calculation_summary": "magnitude=5.1，burst=3.992，growth_rate=3.0，z_score=3.0，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 3 个",
+            "24h star 增量 1366",
+            "方法提及：MCP, RAG",
+            "机构集中：HKUDS, liebridunin1973, 0xTaoZ",
+            "低基线方向出现冷门复活信号"
+          ],
+          "metrics": {
+            "current_1h_count": 3,
+            "current_24h_count": 3,
+            "current_72h_count": 3,
+            "current_7d_count": 3,
+            "baseline_daily_avg_30d": 0.0,
+            "baseline_daily_std_30d": 0.0,
+            "baseline_72h_avg_30d": 0.0,
+            "growth_rate": 3.0,
+            "z_score": 3.0,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.23,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.333,
+            "institution_signal_score": 0.536,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 0.762,
+            "cold_revival_score": 1.0,
+            "paper_count": 0,
+            "repo_count": 3,
+            "github_star_delta": 1366,
+            "method_mentions": 3,
+            "dataset_mentions": 0,
+            "institution_mentions": 3,
+            "burst_score": 3.992,
+            "low_history_confidence": true,
+            "magnitude": 5.1
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "liebridunin1973/meshmuse",
+              "source_url": "https://github.com/liebridunin1973/meshmuse",
+              "published_at": "2026-12-07T01:16:07Z",
+              "match_score": 0.358,
+              "matched_keywords": [
+                "text-to-3d"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "HKUDS/Game-Anything",
+              "source_url": "https://github.com/HKUDS/Game-Anything",
+              "published_at": "2026-12-06T05:12:35Z",
+              "match_score": 0.072,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "0xTaoZ/brain-recall",
+              "source_url": "https://github.com/0xTaoZ/brain-recall",
+              "published_at": "2026-12-04T22:14:52Z",
+              "match_score": 0.072,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/0xTaoZ/brain-recall",
+            "https://github.com/HKUDS/Game-Anything",
+            "https://github.com/liebridunin1973/meshmuse"
+          ],
+          "related_methods": [
+            "MCP",
+            "RAG"
+          ],
+          "related_datasets": [],
+          "related_institutions": [
+            "HKUDS",
+            "liebridunin1973",
+            "0xTaoZ"
+          ],
+          "suggested_watch_keywords": [
+            "llm",
+            "your",
+            "game-anything",
+            "hkuds",
+            "play",
+            "games",
+            "learn",
+            "anything"
+          ],
+          "confidence": 0.4,
+          "caveats": [
+            "历史样本不足 30 天，基线置信度较低。"
+          ],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "机构集中",
+            "冷门复活",
+            "开源驱动",
+            "低置信度",
+            "历史不足"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:3D Generation:2026-12-07:强趋势震荡",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"liebridunin1973/meshmuse\", \"source_url\": \"https://github.com/liebridunin1973/meshmuse\", \"published_at\": \"2026-12-07T01:16:07Z\", \"match_score\": 0.358, \"matched_keywords\": [\"text-to-3d\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"HKUDS/Game-Anything\", \"source_url\": \"https://github.com/HKUDS/Game-Anything\", \"published_at\": \"2026-12-06T05:12:35Z\", \"match_score\": 0.072, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"0xTaoZ/brain-recall\", \"source_url\": \"https://github.com/0xTaoZ/brain-recall\", \"published_at\": \"2026-12-04T22:14:52Z\", \"match_score\": 0.072, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「3D Generation」相关公开信号进行汇总，系统将其判定为“强趋势震荡”（M5.1）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 3 个。代表性目标包括liebridunin1973/meshmuse、HKUDS/Game-Anything、0xTaoZ/brain-recall等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 3 条。开源侧 24 小时 star 增量约为 1366，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到MCP、RAG等线索，方法提及 3 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。机构与账号层面，相关信号涉及HKUDS、liebridunin1973、0xTaoZ，累计提及 3 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察llm、your、game-anything、hkuds、play、games、learn、anything等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.4。需要注意的是，历史样本不足 30 天，基线置信度较低。",
+          "signal_takeaways": [
+            "总体判断：3D Generation 本轮由论文 0 条、GitHub 项目 3 个共同构成观测基础，当前强度为“强趋势震荡”（M5.1）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向MCP、RAG、llm、your、game-anything、hkuds等线索，代表条目包括liebridunin1973/meshmuse、HKUDS/Game-Anything、0xTaoZ/brain-recall，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 3 个 GitHub 项目，24 小时 star 增量约 1366，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 3 次、数据集/Benchmark 相关提及 0 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及HKUDS、liebridunin1973、0xTaoZ，累计提及 3 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 3 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察llm、your、game-anything、hkuds、play、games、learn、anything是否继续出现。当前置信度为 0.4，同时需要注意：历史样本不足 30 天，基线置信度较低。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "liebridunin1973/meshmuse",
+                "url": "https://github.com/liebridunin1973/meshmuse",
+                "source": "github",
+                "reason": "命中 text-to-3d，匹配分 0.358，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "HKUDS/Game-Anything",
+                "url": "https://github.com/HKUDS/Game-Anything",
+                "source": "github",
+                "reason": "匹配分 0.072，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "0xTaoZ/brain-recall",
+                "url": "https://github.com/0xTaoZ/brain-recall",
+                "source": "github",
+                "reason": "匹配分 0.072，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "liebridunin1973/meshmuse",
+              "source_url": "https://github.com/liebridunin1973/meshmuse",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.358,
+              "matched_terms": [
+                "text-to-3d"
+              ],
+              "why_included": "命中 text-to-3d，匹配分 0.358，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "HKUDS/Game-Anything",
+              "source_url": "https://github.com/HKUDS/Game-Anything",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.072,
+              "matched_terms": [],
+              "why_included": "匹配分 0.072，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "0xTaoZ/brain-recall",
+              "source_url": "https://github.com/0xTaoZ/brain-recall",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.072,
+              "matched_terms": [],
+              "why_included": "匹配分 0.072，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 3 个。",
+            "focus_terms": [
+              "MCP",
+              "RAG",
+              "llm",
+              "your",
+              "game-anything",
+              "hkuds",
+              "play",
+              "games"
+            ],
+            "representative_titles": [
+              "liebridunin1973/meshmuse",
+              "HKUDS/Game-Anything",
+              "0xTaoZ/brain-recall"
+            ],
+            "related_institutions": [
+              "HKUDS",
+              "liebridunin1973",
+              "0xTaoZ"
+            ],
+            "paper_count": 0,
+            "repo_count": 3,
+            "github_star_delta": 1366,
+            "method_mentions": 3,
+            "dataset_mentions": 0,
+            "institution_mentions": 3
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-07T15"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-07T15:30:31.080945+00:00",
+      "dedupe_key": "trend:3D Generation:2026-12-07:强趋势震荡",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Multimodal",
+      "magnitude": 5.02,
+      "severity_label": "强趋势震荡",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Multimodal",
+          "title": "Multimodal 出现强趋势震荡",
+          "magnitude": 5.02,
+          "severity_label": "强趋势震荡",
+          "summary": "Multimodal 在当前窗口内出现 0 条论文信号和 3 个 GitHub 项目信号，来源覆盖 repo，系统判定为强趋势震荡。",
+          "calculation_summary": "magnitude=5.02，burst=4.354，growth_rate=-0.945，z_score=-1.338，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 3 个",
+            "24h star 增量 39",
+            "方法提及：RAG",
+            "机构集中：RimEgretPeace, UCSC-VLAA, xiyuanyang45"
+          ],
+          "metrics": {
+            "current_1h_count": 3,
+            "current_24h_count": 3,
+            "current_72h_count": 3,
+            "current_7d_count": 3,
+            "baseline_daily_avg_30d": 72.0,
+            "baseline_daily_std_30d": 50.571,
+            "baseline_72h_avg_30d": 216.0,
+            "growth_rate": -0.945,
+            "z_score": -1.338,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.973,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.333,
+            "institution_signal_score": 0.536,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 0.381,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 3,
+            "github_star_delta": 39,
+            "method_mentions": 1,
+            "dataset_mentions": 0,
+            "institution_mentions": 3,
+            "burst_score": 4.354,
+            "low_history_confidence": false,
+            "magnitude": 5.02
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "UCSC-VLAA/OpenEmbed",
+              "source_url": "https://github.com/UCSC-VLAA/OpenEmbed",
+              "published_at": "2026-12-01T23:40:06Z",
+              "match_score": 0.705,
+              "matched_keywords": [
+                "multimodal",
+                "vision-language"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "RimEgretPeace/google-gemini-ultra",
+              "source_url": "https://github.com/RimEgretPeace/google-gemini-ultra",
+              "published_at": "2026-12-06T15:25:01Z",
+              "match_score": 0.313,
+              "matched_keywords": [
+                "multimodal"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "xiyuanyang45/FlashRobo",
+              "source_url": "https://github.com/xiyuanyang45/FlashRobo",
+              "published_at": "2026-12-03T07:57:17Z",
+              "match_score": 0.313,
+              "matched_keywords": [
+                "VLM"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/RimEgretPeace/google-gemini-ultra",
+            "https://github.com/UCSC-VLAA/OpenEmbed",
+            "https://github.com/xiyuanyang45/FlashRobo"
+          ],
+          "related_methods": [
+            "RAG"
+          ],
+          "related_datasets": [],
+          "related_institutions": [
+            "RimEgretPeace",
+            "UCSC-VLAA",
+            "xiyuanyang45"
+          ],
+          "suggested_watch_keywords": [
+            "multimodal",
+            "reasoning",
+            "google-gemini-ultra",
+            "gemini",
+            "rimegretpeace",
+            "google",
+            "ultra",
+            "artificial"
+          ],
+          "confidence": 0.55,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "机构集中",
+            "开源驱动"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Multimodal:2026-12-07:强趋势震荡",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"UCSC-VLAA/OpenEmbed\", \"source_url\": \"https://github.com/UCSC-VLAA/OpenEmbed\", \"published_at\": \"2026-12-01T23:40:06Z\", \"match_score\": 0.705, \"matched_keywords\": [\"multimodal\", \"vision-language\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"RimEgretPeace/google-gemini-ultra\", \"source_url\": \"https://github.com/RimEgretPeace/google-gemini-ultra\", \"published_at\": \"2026-12-06T15:25:01Z\", \"match_score\": 0.313, \"matched_keywords\": [\"multimodal\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"xiyuanyang45/FlashRobo\", \"source_url\": \"https://github.com/xiyuanyang45/FlashRobo\", \"published_at\": \"2026-12-03T07:57:17Z\", \"match_score\": 0.313, \"matched_keywords\": [\"VLM\"], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Multimodal」相关公开信号进行汇总，系统将其判定为“强趋势震荡”（M5.0）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 3 个。代表性目标包括UCSC-VLAA/OpenEmbed、RimEgretPeace/google-gemini-ultra、xiyuanyang45/FlashRobo等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 3 条。开源侧 24 小时 star 增量约为 39，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到RAG等线索，方法提及 1 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。机构与账号层面，相关信号涉及RimEgretPeace、UCSC-VLAA、xiyuanyang45，累计提及 3 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察multimodal、reasoning、google-gemini-ultra、gemini、rimegretpeace、google、ultra、artificial等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.6。",
+          "signal_takeaways": [
+            "总体判断：Multimodal 本轮由论文 0 条、GitHub 项目 3 个共同构成观测基础，当前强度为“强趋势震荡”（M5.0）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向RAG、multimodal、reasoning、google-gemini-ultra、gemini、rimegretpeace等线索，代表条目包括UCSC-VLAA/OpenEmbed、RimEgretPeace/google-gemini-ultra、xiyuanyang45/FlashRobo，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 3 个 GitHub 项目，24 小时 star 增量约 39，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 1 次、数据集/Benchmark 相关提及 0 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及RimEgretPeace、UCSC-VLAA、xiyuanyang45，累计提及 3 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 3 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察multimodal、reasoning、google-gemini-ultra、gemini、rimegretpeace、google、ultra、artificial是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "UCSC-VLAA/OpenEmbed",
+                "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+                "source": "github",
+                "reason": "命中 multimodal、vision-language，匹配分 0.705，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "RimEgretPeace/google-gemini-ultra",
+                "url": "https://github.com/RimEgretPeace/google-gemini-ultra",
+                "source": "github",
+                "reason": "命中 multimodal，匹配分 0.313，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "xiyuanyang45/FlashRobo",
+                "url": "https://github.com/xiyuanyang45/FlashRobo",
+                "source": "github",
+                "reason": "命中 VLM，匹配分 0.313，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "UCSC-VLAA/OpenEmbed",
+              "source_url": "https://github.com/UCSC-VLAA/OpenEmbed",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.705,
+              "matched_terms": [
+                "multimodal",
+                "vision-language"
+              ],
+              "why_included": "命中 multimodal、vision-language，匹配分 0.705，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "RimEgretPeace/google-gemini-ultra",
+              "source_url": "https://github.com/RimEgretPeace/google-gemini-ultra",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.313,
+              "matched_terms": [
+                "multimodal"
+              ],
+              "why_included": "命中 multimodal，匹配分 0.313，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "xiyuanyang45/FlashRobo",
+              "source_url": "https://github.com/xiyuanyang45/FlashRobo",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.313,
+              "matched_terms": [
+                "VLM"
+              ],
+              "why_included": "命中 VLM，匹配分 0.313，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 3 个。",
+            "focus_terms": [
+              "RAG",
+              "multimodal",
+              "reasoning",
+              "google-gemini-ultra",
+              "gemini",
+              "rimegretpeace",
+              "google",
+              "ultra"
+            ],
+            "representative_titles": [
+              "UCSC-VLAA/OpenEmbed",
+              "RimEgretPeace/google-gemini-ultra",
+              "xiyuanyang45/FlashRobo"
+            ],
+            "related_institutions": [
+              "RimEgretPeace",
+              "UCSC-VLAA",
+              "xiyuanyang45"
+            ],
+            "paper_count": 0,
+            "repo_count": 3,
+            "github_star_delta": 39,
+            "method_mentions": 1,
+            "dataset_mentions": 0,
+            "institution_mentions": 3
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-07T15"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-07T15:30:31.080945+00:00",
+      "dedupe_key": "trend:Multimodal:2026-12-07:强趋势震荡",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
     }
   ]
 }
