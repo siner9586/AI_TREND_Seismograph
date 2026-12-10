@@ -1,5 +1,5 @@
 {
-  "window": "2026-12-10T10",
+  "window": "2026-12-10",
   "nodes": [
     {
       "id": "agents",
@@ -12,8 +12,8 @@
       "id": "model-context-protocol",
       "label": "Model Context Protocol",
       "type": "topic",
-      "count": 16,
-      "weight": 0.752
+      "count": 14,
+      "weight": 0.683
     },
     {
       "id": "rag",
@@ -23,15 +23,8 @@
       "weight": 0.683
     },
     {
-      "id": "mcp",
-      "label": "MCP",
-      "type": "method",
-      "count": 10,
-      "weight": 0.545
-    },
-    {
-      "id": "agent",
-      "label": "agent",
+      "id": "agents",
+      "label": "agents",
       "type": "keyword",
       "count": 9,
       "weight": 0.51
@@ -44,18 +37,25 @@
       "weight": 0.476
     },
     {
-      "id": "tool-use",
-      "label": "Tool Use",
-      "type": "topic",
+      "id": "mcp",
+      "label": "MCP",
+      "type": "method",
       "count": 8,
       "weight": 0.476
     },
     {
-      "id": "agents",
-      "label": "agents",
+      "id": "agent",
+      "label": "agent",
       "type": "keyword",
       "count": 8,
       "weight": 0.476
+    },
+    {
+      "id": "tool-use",
+      "label": "Tool Use",
+      "type": "topic",
+      "count": 6,
+      "weight": 0.407
     },
     {
       "id": "engineering",
@@ -63,20 +63,6 @@
       "type": "keyword",
       "count": 6,
       "weight": 0.407
-    },
-    {
-      "id": "mcp",
-      "label": "mcp",
-      "type": "keyword",
-      "count": 5,
-      "weight": 0.372
-    },
-    {
-      "id": "robotics",
-      "label": "Robotics",
-      "type": "topic",
-      "count": 5,
-      "weight": 0.372
     },
     {
       "id": "artificial",
@@ -114,8 +100,8 @@
       "weight": 0.338
     },
     {
-      "id": "rust",
-      "label": "rust",
+      "id": "mcp",
+      "label": "mcp",
       "type": "keyword",
       "count": 4,
       "weight": 0.338
@@ -124,6 +110,13 @@
       "id": "skill",
       "label": "skill",
       "type": "keyword",
+      "count": 4,
+      "weight": 0.338
+    },
+    {
+      "id": "robotics",
+      "label": "Robotics",
+      "type": "topic",
       "count": 4,
       "weight": 0.338
     },
@@ -149,29 +142,36 @@
       "weight": 0.303
     },
     {
-      "id": "reasoning",
-      "label": "Reasoning",
+      "id": "coding",
+      "label": "coding",
+      "type": "keyword",
+      "count": 3,
+      "weight": 0.303
+    },
+    {
+      "id": "video-generation",
+      "label": "Video Generation",
       "type": "topic",
       "count": 3,
       "weight": 0.303
     },
     {
-      "id": "blender",
-      "label": "blender",
+      "id": "benchmark",
+      "label": "Benchmark",
+      "type": "topic",
+      "count": 3,
+      "weight": 0.303
+    },
+    {
+      "id": "rust",
+      "label": "rust",
       "type": "keyword",
       "count": 3,
       "weight": 0.303
     },
     {
-      "id": "real-time",
-      "label": "real-time",
-      "type": "keyword",
-      "count": 3,
-      "weight": 0.303
-    },
-    {
-      "id": "design",
-      "label": "design",
+      "id": "llm",
+      "label": "llm",
       "type": "keyword",
       "count": 3,
       "weight": 0.303
@@ -240,29 +240,8 @@
       "weight": 0.269
     },
     {
-      "id": "coding",
-      "label": "coding",
-      "type": "keyword",
-      "count": 2,
-      "weight": 0.269
-    },
-    {
-      "id": "video-generation",
-      "label": "Video Generation",
-      "type": "topic",
-      "count": 2,
-      "weight": 0.269
-    },
-    {
-      "id": "multimodal",
-      "label": "Multimodal",
-      "type": "topic",
-      "count": 2,
-      "weight": 0.269
-    },
-    {
-      "id": "benchmark",
-      "label": "Benchmark",
+      "id": "reasoning",
+      "label": "Reasoning",
       "type": "topic",
       "count": 2,
       "weight": 0.269
@@ -296,6 +275,13 @@
       "weight": 0.269
     },
     {
+      "id": "blender",
+      "label": "blender",
+      "type": "keyword",
+      "count": 2,
+      "weight": 0.269
+    },
+    {
       "id": "written",
       "label": "written",
       "type": "keyword",
@@ -303,23 +289,23 @@
       "weight": 0.269
     },
     {
-      "id": "llm",
-      "label": "llm",
+      "id": "one",
+      "label": "one",
       "type": "keyword",
       "count": 2,
       "weight": 0.269
     },
     {
-      "id": "your",
-      "label": "your",
+      "id": "zero-dep",
+      "label": "zero-dep",
       "type": "keyword",
       "count": 2,
       "weight": 0.269
     },
     {
-      "id": "memory",
-      "label": "Memory",
-      "type": "topic",
+      "id": "image",
+      "label": "image",
+      "type": "keyword",
       "count": 2,
       "weight": 0.269
     },
@@ -345,6 +331,20 @@
       "weight": 0.269
     },
     {
+      "id": "memory",
+      "label": "Memory",
+      "type": "topic",
+      "count": 2,
+      "weight": 0.269
+    },
+    {
+      "id": "cli",
+      "label": "cli",
+      "type": "keyword",
+      "count": 2,
+      "weight": 0.269
+    },
+    {
       "id": "cursor",
       "label": "cursor",
       "type": "keyword",
@@ -352,15 +352,8 @@
       "weight": 0.269
     },
     {
-      "id": "embodied-ai",
-      "label": "Embodied AI",
-      "type": "topic",
-      "count": 2,
-      "weight": 0.269
-    },
-    {
-      "id": "robot",
-      "label": "robot",
+      "id": "design",
+      "label": "design",
       "type": "keyword",
       "count": 2,
       "weight": 0.269
@@ -420,826 +413,806 @@
       "type": "keyword",
       "count": 1,
       "weight": 0.234
+    },
+    {
+      "id": "duolingo-max-bypass-subscription",
+      "label": "duolingo-max-bypass-subscription",
+      "type": "keyword",
+      "count": 1,
+      "weight": 0.234
     }
   ],
   "edges": [
     {
       "source": "agents",
-      "target": "model-context-protocol",
-      "cooccurrence_count": 15,
+      "target": "rag",
+      "cooccurrence_count": 14,
       "weight": 1.0,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
-      "target": "rag",
-      "cooccurrence_count": 14,
-      "weight": 0.933,
+      "target": "model-context-protocol",
+      "cooccurrence_count": 13,
+      "weight": 0.929,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "mcp",
       "target": "rag",
       "cooccurrence_count": 10,
-      "weight": 0.667,
+      "weight": 0.714,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "rag",
       "cooccurrence_count": 10,
-      "weight": 0.667,
+      "weight": 0.714,
       "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "mcp",
-      "target": "model-context-protocol",
-      "cooccurrence_count": 9,
-      "weight": 0.6,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "mcp",
-      "cooccurrence_count": 9,
-      "weight": 0.6,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "agent",
-      "cooccurrence_count": 9,
-      "weight": 0.6,
-      "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "agents",
-      "cooccurrence_count": 8,
-      "weight": 0.533,
+      "cooccurrence_count": 9,
+      "weight": 0.643,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "agent",
+      "cooccurrence_count": 8,
+      "weight": 0.571,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "model-context-protocol",
+      "target": "agents",
+      "cooccurrence_count": 8,
+      "weight": 0.571,
+      "windows": [
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "agents",
       "cooccurrence_count": 8,
-      "weight": 0.533,
+      "weight": 0.571,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "ai-coding",
       "target": "agents",
       "cooccurrence_count": 7,
-      "weight": 0.467,
+      "weight": 0.5,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "mcp",
+      "target": "model-context-protocol",
+      "cooccurrence_count": 7,
+      "weight": 0.5,
+      "windows": [
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
-      "target": "tool-use",
+      "target": "mcp",
       "cooccurrence_count": 7,
-      "weight": 0.467,
+      "weight": 0.5,
       "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "model-context-protocol",
-      "target": "agents",
-      "cooccurrence_count": 7,
-      "weight": 0.467,
-      "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "rag",
       "cooccurrence_count": 7,
-      "weight": 0.467,
+      "weight": 0.5,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "rag",
       "cooccurrence_count": 6,
-      "weight": 0.4,
+      "weight": 0.429,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
-      "source": "mcp",
-      "target": "mcp",
-      "cooccurrence_count": 5,
-      "weight": 0.333,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "model-context-protocol",
+      "source": "agents",
       "target": "tool-use",
       "cooccurrence_count": 5,
-      "weight": 0.333,
+      "weight": 0.357,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "code",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
-      "source": "model-context-protocol",
+      "source": "mcp",
       "target": "mcp",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "mcp",
-      "cooccurrence_count": 4,
-      "weight": 0.267,
-      "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agent",
       "target": "skill",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "skill",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "engineering",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "mcp",
       "target": "agents",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "engineering",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "llms",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "tutorials",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "mcp",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "memory",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "robotics",
       "target": "world-model",
       "cooccurrence_count": 4,
-      "weight": 0.267,
+      "weight": 0.286,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "artificial",
       "target": "intelligence",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
-      "target": "rust",
+      "target": "coding",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "ai-coding",
-      "target": "model-context-protocol",
+      "target": "coding",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "model-context-protocol",
+      "target": "mcp",
+      "cooccurrence_count": 3,
+      "weight": 0.214,
+      "windows": [
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "engineering",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "tool-use",
       "target": "agents",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "engineering",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
+      "target": "tool-use",
+      "cooccurrence_count": 3,
+      "weight": 0.214,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "ai-coding",
       "target": "agent",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "mcp",
+      "cooccurrence_count": 3,
+      "weight": 0.214,
+      "windows": [
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "rag",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "codex",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "codex",
       "cooccurrence_count": 3,
-      "weight": 0.2,
+      "weight": 0.214,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "ai-coding",
       "target": "claude",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "artificial",
       "target": "assistant",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "artificial",
       "target": "free",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "assistant",
       "target": "intelligence",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "free",
       "target": "intelligence",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "applied",
       "target": "engineering",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "applied",
       "target": "hazrat-ali9",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "engineering",
       "target": "hazrat-ali9",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "explores",
       "target": "hazrat-ali9",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "agentic",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
-      "target": "coding",
+      "target": "video-generation",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "ai-coding",
-      "target": "coding",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "multimodal",
-      "target": "reasoning",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "games",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "3d-generation",
       "target": "blender",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "blender",
-      "target": "mcp",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "mcp",
-      "target": "blender",
+      "target": "video-generation",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "video-generation",
+      "target": "mcp",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
-      "target": "blender",
+      "target": "video-generation",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
-      "target": "blender",
+      "target": "one",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "mcp",
-      "target": "rust",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "tool-use",
-      "target": "mcp",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "mcp",
-      "target": "rust",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "mcp",
-      "target": "tool-use",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "mcp",
-      "target": "agent",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "memory",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "mcp",
-      "target": "memory",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "real-time",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "ai-coding",
-      "target": "agent",
+      "target": "model-context-protocol",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "agent",
+      "target": "coding",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "agent",
+      "target": "zero-dep",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "rust",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "zero-dep",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "ai-coding",
+      "target": "skill",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "ai-coding",
+      "target": "zero-dep",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "coding",
+      "target": "skill",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "coding",
+      "target": "zero-dep",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "source": "skill",
+      "target": "zero-dep",
+      "cooccurrence_count": 2,
+      "weight": 0.143,
+      "windows": [
+        "2026-12-10"
       ]
     },
     {
       "source": "agent",
       "target": "claude",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agent",
       "target": "code",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "claude",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
-      "target": "design",
+      "target": "image",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "model-context-protocol",
-      "target": "design",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
-      ]
-    },
-    {
-      "source": "tool-use",
-      "target": "design",
-      "cooccurrence_count": 2,
-      "weight": 0.133,
-      "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "llms",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "tutorials",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "llms",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "rag",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "agents",
       "target": "tutorials",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "engineering",
       "target": "llms",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "mcp",
       "target": "engineering",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "engineering",
       "target": "rag",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "engineering",
       "target": "tutorials",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "mcp",
       "target": "llms",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "llms",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "llms",
       "target": "rag",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "llms",
       "target": "tutorials",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "mcp",
       "target": "rag",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "mcp",
       "target": "tutorials",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "rag",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "tutorials",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     },
     {
       "source": "rag",
       "target": "tutorials",
       "cooccurrence_count": 2,
-      "weight": 0.133,
+      "weight": 0.143,
       "windows": [
-        "2026-12-10T10"
+        "2026-12-10"
       ]
     }
   ]
