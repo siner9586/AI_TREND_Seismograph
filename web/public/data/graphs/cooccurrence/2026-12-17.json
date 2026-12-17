@@ -1,5 +1,5 @@
 {
-  "window": "2026-12-17T05",
+  "window": "2026-12-17T13",
   "nodes": [
     {
       "id": "agents",
@@ -11,7 +11,7 @@
     {
       "id": "rag",
       "label": "RAG",
-      "type": "method",
+      "type": "topic",
       "count": 16,
       "weight": 1.0
     },
@@ -37,23 +37,30 @@
       "weight": 0.6
     },
     {
-      "id": "world-model",
-      "label": "World Model",
+      "id": "speech",
+      "label": "Speech",
       "type": "topic",
       "count": 7,
       "weight": 0.55
     },
     {
-      "id": "robotics",
-      "label": "Robotics",
+      "id": "world-model",
+      "label": "World Model",
       "type": "topic",
-      "count": 7,
-      "weight": 0.55
+      "count": 6,
+      "weight": 0.5
     },
     {
       "id": "machine",
       "label": "machine",
       "type": "keyword",
+      "count": 6,
+      "weight": 0.5
+    },
+    {
+      "id": "robotics",
+      "label": "Robotics",
+      "type": "topic",
       "count": 6,
       "weight": 0.5
     },
@@ -93,20 +100,6 @@
       "weight": 0.45
     },
     {
-      "id": "rob",
-      "label": "rob",
-      "type": "keyword",
-      "count": 5,
-      "weight": 0.45
-    },
-    {
-      "id": "speech",
-      "label": "Speech",
-      "type": "topic",
-      "count": 5,
-      "weight": 0.45
-    },
-    {
       "id": "hazrat-ali9",
       "label": "hazrat-ali9",
       "type": "keyword",
@@ -135,18 +128,11 @@
       "weight": 0.4
     },
     {
-      "id": "papen",
-      "label": "papen",
+      "id": "rob",
+      "label": "rob",
       "type": "keyword",
       "count": 4,
       "weight": 0.4
-    },
-    {
-      "id": "software",
-      "label": "software",
-      "type": "keyword",
-      "count": 3,
-      "weight": 0.35
     },
     {
       "id": "mcp",
@@ -198,6 +184,13 @@
       "weight": 0.35
     },
     {
+      "id": "papen",
+      "label": "papen",
+      "type": "keyword",
+      "count": 3,
+      "weight": 0.35
+    },
+    {
       "id": "knowledge",
       "label": "knowledge",
       "type": "keyword",
@@ -207,6 +200,13 @@
     {
       "id": "project",
       "label": "project",
+      "type": "keyword",
+      "count": 2,
+      "weight": 0.3
+    },
+    {
+      "id": "software",
+      "label": "software",
       "type": "keyword",
       "count": 2,
       "weight": 0.3
@@ -352,8 +352,8 @@
       "weight": 0.3
     },
     {
-      "id": "synthesizer",
-      "label": "synthesizer",
+      "id": "robot",
+      "label": "robot",
       "type": "keyword",
       "count": 2,
       "weight": 0.3
@@ -361,20 +361,6 @@
     {
       "id": "audio",
       "label": "audio",
-      "type": "keyword",
-      "count": 2,
-      "weight": 0.3
-    },
-    {
-      "id": "embodied-ai",
-      "label": "Embodied AI",
-      "type": "topic",
-      "count": 2,
-      "weight": 0.3
-    },
-    {
-      "id": "plugin",
-      "label": "plugin",
       "type": "keyword",
       "count": 2,
       "weight": 0.3
@@ -420,6 +406,20 @@
       "type": "keyword",
       "count": 1,
       "weight": 0.25
+    },
+    {
+      "id": "third",
+      "label": "third",
+      "type": "keyword",
+      "count": 1,
+      "weight": 0.25
+    },
+    {
+      "id": "development",
+      "label": "development",
+      "type": "keyword",
+      "count": 1,
+      "weight": 0.25
     }
   ],
   "edges": [
@@ -429,7 +429,7 @@
       "cooccurrence_count": 12,
       "weight": 1.0,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -438,7 +438,7 @@
       "cooccurrence_count": 8,
       "weight": 0.667,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -447,7 +447,7 @@
       "cooccurrence_count": 8,
       "weight": 0.667,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -456,7 +456,7 @@
       "cooccurrence_count": 8,
       "weight": 0.667,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -465,7 +465,7 @@
       "cooccurrence_count": 7,
       "weight": 0.583,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -474,7 +474,7 @@
       "cooccurrence_count": 7,
       "weight": 0.583,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -483,7 +483,7 @@
       "cooccurrence_count": 6,
       "weight": 0.5,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -492,16 +492,7 @@
       "cooccurrence_count": 6,
       "weight": 0.5,
       "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "robotics",
-      "target": "world-model",
-      "cooccurrence_count": 6,
-      "weight": 0.5,
-      "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -510,25 +501,34 @@
       "cooccurrence_count": 5,
       "weight": 0.417,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
       "source": "robotics",
-      "target": "rob",
+      "target": "speech",
       "cooccurrence_count": 5,
       "weight": 0.417,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
-      "source": "world-model",
-      "target": "rob",
+      "source": "robotics",
+      "target": "world-model",
       "cooccurrence_count": 5,
       "weight": 0.417,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "speech",
+      "target": "world-model",
+      "cooccurrence_count": 5,
+      "weight": 0.417,
+      "windows": [
+        "2026-12-17T13"
       ]
     },
     {
@@ -537,7 +537,7 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -546,7 +546,7 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -555,7 +555,7 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -564,7 +564,7 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -573,7 +573,7 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -582,16 +582,7 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "rag",
-      "target": "mcp",
-      "cooccurrence_count": 4,
-      "weight": 0.333,
-      "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -600,7 +591,16 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "rag",
+      "target": "mcp",
+      "cooccurrence_count": 4,
+      "weight": 0.333,
+      "windows": [
+        "2026-12-17T13"
       ]
     },
     {
@@ -609,52 +609,34 @@
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
-      "source": "papen",
+      "source": "robotics",
       "target": "rob",
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "robotics",
-      "target": "papen",
-      "cooccurrence_count": 4,
-      "weight": 0.333,
-      "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "world-model",
-      "target": "papen",
-      "cooccurrence_count": 4,
-      "weight": 0.333,
-      "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "robotics",
-      "target": "speech",
-      "cooccurrence_count": 4,
-      "weight": 0.333,
-      "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
       "source": "speech",
-      "target": "world-model",
+      "target": "rob",
       "cooccurrence_count": 4,
       "weight": 0.333,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "world-model",
+      "target": "rob",
+      "cooccurrence_count": 4,
+      "weight": 0.333,
+      "windows": [
+        "2026-12-17T13"
       ]
     },
     {
@@ -663,7 +645,7 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -672,7 +654,7 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -681,7 +663,7 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -690,7 +672,7 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -699,7 +681,7 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -708,7 +690,7 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -717,7 +699,7 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -726,16 +708,43 @@
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
-      "source": "speech",
+      "source": "papen",
       "target": "rob",
       "cooccurrence_count": 3,
       "weight": 0.25,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "robotics",
+      "target": "papen",
+      "cooccurrence_count": 3,
+      "weight": 0.25,
+      "windows": [
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "speech",
+      "target": "papen",
+      "cooccurrence_count": 3,
+      "weight": 0.25,
+      "windows": [
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "world-model",
+      "target": "papen",
+      "cooccurrence_count": 3,
+      "weight": 0.25,
+      "windows": [
+        "2026-12-17T13"
       ]
     },
     {
@@ -744,7 +753,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -753,7 +762,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -762,16 +771,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "model-context-protocol",
-      "target": "agents",
-      "cooccurrence_count": 2,
-      "weight": 0.167,
-      "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -780,7 +780,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -789,7 +789,16 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "model-context-protocol",
+      "target": "agents",
+      "cooccurrence_count": 2,
+      "weight": 0.167,
+      "windows": [
+        "2026-12-17T13"
       ]
     },
     {
@@ -798,7 +807,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -807,7 +816,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -816,7 +825,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -825,7 +834,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -834,7 +843,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -843,7 +852,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -852,7 +861,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -861,7 +870,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -870,7 +879,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -879,7 +888,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -888,7 +897,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -897,7 +906,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -906,7 +915,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -915,7 +924,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -924,7 +933,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -933,7 +942,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -942,7 +951,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -951,7 +960,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -960,7 +969,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -969,7 +978,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -978,7 +987,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -987,7 +996,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -996,7 +1005,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1005,7 +1014,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1014,7 +1023,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1023,7 +1032,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1032,34 +1041,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "research",
-      "cooccurrence_count": 2,
-      "weight": 0.167,
-      "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "antigravity",
-      "cooccurrence_count": 2,
-      "weight": 0.167,
-      "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "model-context-protocol",
-      "target": "antigravity",
-      "cooccurrence_count": 2,
-      "weight": 0.167,
-      "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1068,7 +1050,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1077,7 +1059,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1086,7 +1068,34 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "research",
+      "cooccurrence_count": 2,
+      "weight": 0.167,
+      "windows": [
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "antigravity",
+      "cooccurrence_count": 2,
+      "weight": 0.167,
+      "windows": [
+        "2026-12-17T13"
+      ]
+    },
+    {
+      "source": "model-context-protocol",
+      "target": "antigravity",
+      "cooccurrence_count": 2,
+      "weight": 0.167,
+      "windows": [
+        "2026-12-17T13"
       ]
     },
     {
@@ -1095,7 +1104,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1104,7 +1113,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1113,7 +1122,7 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
@@ -1122,34 +1131,16 @@
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     },
     {
       "source": "rag",
-      "target": "engineering",
+      "target": "speech",
       "cooccurrence_count": 2,
       "weight": 0.167,
       "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "rag",
-      "target": "hazrat-ali9",
-      "cooccurrence_count": 2,
-      "weight": 0.167,
-      "windows": [
-        "2026-12-17T05"
-      ]
-    },
-    {
-      "source": "long-context",
-      "target": "rag",
-      "cooccurrence_count": 2,
-      "weight": 0.167,
-      "windows": [
-        "2026-12-17T05"
+        "2026-12-17T13"
       ]
     }
   ]
