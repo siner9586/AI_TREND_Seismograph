@@ -727300,6 +727300,595 @@
           "reason": "PUSH_WEBHOOK_URL not configured"
         }
       ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "TinyML",
+      "magnitude": 5.05,
+      "severity_label": "强趋势震荡",
+      "payload_json": {
+        "hotspot": {
+          "topic": "TinyML",
+          "title": "TinyML 出现强趋势震荡",
+          "magnitude": 5.05,
+          "severity_label": "强趋势震荡",
+          "summary": "TinyML 在当前窗口内出现 0 条论文信号和 1 个 GitHub 项目信号，来源覆盖 repo，系统判定为强趋势震荡。",
+          "calculation_summary": "magnitude=5.05，burst=3.581，growth_rate=-0.92，z_score=-23.0，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 1 个",
+            "24h star 增量 148",
+            "机构集中：OpenAI, zhu-j-faceonlive"
+          ],
+          "metrics": {
+            "current_1h_count": 1,
+            "current_24h_count": 1,
+            "current_72h_count": 1,
+            "current_7d_count": 1,
+            "baseline_daily_avg_30d": 24.0,
+            "baseline_daily_std_30d": 0.0,
+            "baseline_72h_avg_30d": 72.0,
+            "growth_rate": -0.92,
+            "z_score": -23.0,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.581,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 1.0,
+            "institution_signal_score": 1.386,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 0.0,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 1,
+            "github_star_delta": 148,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 2,
+            "burst_score": 3.581,
+            "low_history_confidence": true,
+            "magnitude": 5.05
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "zhu-j-faceonlive/Chotu-TTS",
+              "source_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+              "published_at": "2026-12-20T07:33:18Z",
+              "match_score": 0.52,
+              "matched_keywords": [
+                "TinyML",
+                "tinyml"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+          ],
+          "related_methods": [],
+          "related_datasets": [],
+          "related_institutions": [
+            "OpenAI",
+            "zhu-j-faceonlive"
+          ],
+          "suggested_watch_keywords": [
+            "text-to-speech",
+            "tts",
+            "offline",
+            "python",
+            "onnx",
+            "webassembly",
+            "llm",
+            "zhu-j-faceonlive"
+          ],
+          "confidence": 0.28,
+          "caveats": [
+            "历史样本不足 30 天，基线置信度较低。"
+          ],
+          "tags": [
+            "GitHub 暴涨",
+            "机构集中",
+            "开源驱动",
+            "低置信度",
+            "历史不足"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:TinyML:2026-12-23:强趋势震荡",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"zhu-j-faceonlive/Chotu-TTS\", \"source_url\": \"https://github.com/zhu-j-faceonlive/Chotu-TTS\", \"published_at\": \"2026-12-20T07:33:18Z\", \"match_score\": 0.52, \"matched_keywords\": [\"TinyML\", \"tinyml\"], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「TinyML」相关公开信号进行汇总，系统将其判定为“强趋势震荡”（M5.0）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 1 个。代表性目标包括zhu-j-faceonlive/Chotu-TTS等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 1 条。开源侧 24 小时 star 增量约为 148，说明该方向至少在短期工程关注度上出现了可观察的聚集。机构与账号层面，相关信号涉及OpenAI、zhu-j-faceonlive，累计提及 2 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察text-to-speech、tts、offline、python、onnx、webassembly、llm、zhu-j-faceonlive等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.3。需要注意的是，历史样本不足 30 天，基线置信度较低。",
+          "signal_takeaways": [
+            "总体判断：TinyML 本轮由论文 0 条、GitHub 项目 1 个共同构成观测基础，当前强度为“强趋势震荡”（M5.0）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向text-to-speech、tts、offline、python、onnx、webassembly等线索，代表条目包括zhu-j-faceonlive/Chotu-TTS，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 1 个 GitHub 项目，24 小时 star 增量约 148，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "机构与账号归纳：相关信号涉及OpenAI、zhu-j-faceonlive，累计提及 2 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 1 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察text-to-speech、tts、offline、python、onnx、webassembly、llm、zhu-j-faceonlive是否继续出现。当前置信度为 0.3，同时需要注意：历史样本不足 30 天，基线置信度较低。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "zhu-j-faceonlive/Chotu-TTS",
+                "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+                "source": "github",
+                "reason": "命中 TinyML，匹配分 0.52，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "zhu-j-faceonlive/Chotu-TTS",
+              "source_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.52,
+              "matched_terms": [
+                "TinyML"
+              ],
+              "why_included": "命中 TinyML，匹配分 0.52，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 1 个。",
+            "focus_terms": [
+              "text-to-speech",
+              "tts",
+              "offline",
+              "python",
+              "onnx",
+              "webassembly",
+              "llm",
+              "zhu-j-faceonlive"
+            ],
+            "representative_titles": [
+              "zhu-j-faceonlive/Chotu-TTS"
+            ],
+            "related_institutions": [
+              "OpenAI",
+              "zhu-j-faceonlive"
+            ],
+            "paper_count": 0,
+            "repo_count": 1,
+            "github_star_delta": 148,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 2
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-23T11"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-23T11:32:59.186906+00:00",
+      "dedupe_key": "trend:TinyML:2026-12-23:强趋势震荡",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Memory",
+      "magnitude": 4.99,
+      "severity_label": "疑似爆发",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Memory",
+          "title": "Memory 出现疑似爆发",
+          "magnitude": 4.99,
+          "severity_label": "疑似爆发",
+          "summary": "Memory 在当前窗口内出现 0 条论文信号和 15 个 GitHub 项目信号，来源覆盖 repo，系统判定为疑似爆发。",
+          "calculation_summary": "magnitude=4.99，burst=4.756，growth_rate=-0.957，z_score=-3.961，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 15 个",
+            "24h star 增量 1311",
+            "方法提及：MCP, RAG",
+            "机构集中：OpenAI, Sudhendra, zhu-j-faceonlive"
+          ],
+          "metrics": {
+            "current_1h_count": 15,
+            "current_24h_count": 15,
+            "current_72h_count": 15,
+            "current_7d_count": 15,
+            "baseline_daily_avg_30d": 374.0,
+            "baseline_daily_std_30d": 89.644,
+            "baseline_72h_avg_30d": 1122.0,
+            "growth_rate": -0.957,
+            "z_score": -3.961,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.613,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.133,
+            "institution_signal_score": 0.393,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 1.144,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 15,
+            "github_star_delta": 1311,
+            "method_mentions": 7,
+            "dataset_mentions": 0,
+            "institution_mentions": 17,
+            "burst_score": 4.756,
+            "low_history_confidence": false,
+            "magnitude": 4.99
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "flufy3d/MemKernel",
+              "source_url": "https://github.com/flufy3d/MemKernel",
+              "published_at": "2026-12-17T21:25:30Z",
+              "match_score": 0.35,
+              "matched_keywords": [
+                "memory"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "GenesysBrainLLD/brain_core",
+              "source_url": "https://github.com/GenesysBrainLLD/brain_core",
+              "published_at": "2026-12-21T16:34:15Z",
+              "match_score": 0.35,
+              "matched_keywords": [
+                "memory"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "Sudhendra/pretrain-index",
+              "source_url": "https://github.com/Sudhendra/pretrain-index",
+              "published_at": "2026-12-19T21:14:14Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "zhu-j-faceonlive/Chotu-TTS",
+              "source_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+              "published_at": "2026-12-20T07:33:18Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "thom-heinrich/piratecontextprotocol",
+              "source_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+              "published_at": "2026-12-20T12:23:43Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "Bndrwe/bob",
+              "source_url": "https://github.com/Bndrwe/bob",
+              "published_at": "2026-12-18T20:56:48Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "51bodila/101-percent-of-astra-6.3",
+              "source_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+              "published_at": "2026-12-17T17:43:09Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "xzx34/PaperDraw",
+              "source_url": "https://github.com/xzx34/PaperDraw",
+              "published_at": "2026-12-16T21:50:17Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/51bodila/101-percent-of-astra-6.3",
+            "https://github.com/Bndrwe/bob",
+            "https://github.com/GenesysBrainLLD/brain_core",
+            "https://github.com/MiG-NJU/MiniSkydive",
+            "https://github.com/Sudhendra/pretrain-index",
+            "https://github.com/facebookresearch/RoLT",
+            "https://github.com/flufy3d/MemKernel",
+            "https://github.com/gmidave/ai-motion-studio",
+            "https://github.com/huizhi-ai/AI-IAM",
+            "https://github.com/khang99kl/orca",
+            "https://github.com/ndragun92/gamedev-craft",
+            "https://github.com/thom-heinrich/piratecontextprotocol",
+            "https://github.com/xzx34/PaperDraw",
+            "https://github.com/zeeekh35k/skills",
+            "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+          ],
+          "related_methods": [
+            "MCP",
+            "RAG"
+          ],
+          "related_datasets": [],
+          "related_institutions": [
+            "OpenAI",
+            "Sudhendra",
+            "zhu-j-faceonlive",
+            "thom-heinrich",
+            "Bndrwe",
+            "51bodila",
+            "xzx34",
+            "huizhi-ai"
+          ],
+          "suggested_watch_keywords": [
+            "agents",
+            "code",
+            "mcp",
+            "claude",
+            "codex",
+            "knowledge",
+            "sources",
+            "llm"
+          ],
+          "confidence": 0.72,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "机构集中",
+            "开源驱动"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Memory:2026-12-23:疑似爆发",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"flufy3d/MemKernel\", \"source_url\": \"https://github.com/flufy3d/MemKernel\", \"published_at\": \"2026-12-17T21:25:30Z\", \"match_score\": 0.35, \"matched_keywords\": [\"memory\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"GenesysBrainLLD/brain_core\", \"source_url\": \"https://github.com/GenesysBrainLLD/brain_core\", \"published_at\": \"2026-12-21T16:34:15Z\", \"match_score\": 0.35, \"matched_keywords\": [\"memory\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"Sudhendra/pretrain-index\", \"source_url\": \"https://github.com/Sudhendra/pretrain-index\", \"published_at\": \"2026-12-19T21:14:14Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"zhu-j-faceonlive/Chotu-TTS\", \"source_url\": \"https://github.com/zhu-j-faceonlive/Chotu-TTS\", \"published_at\": \"2026-12-20T07:33:18Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"thom-heinrich/piratecontextprotocol\", \"source_url\": \"https://github.com/thom-heinrich/piratecontextprotocol\", \"published_at\": \"2026-12-20T12:23:43Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"Bndrwe/bob\", \"source_url\": \"https://github.com/Bndrwe/bob\", \"published_at\": \"2026-12-18T20:56:48Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"51bodila/101-percent-of-astra-6.3\", \"source_url\": \"https://github.com/51bodila/101-percent-of-astra-6.3\", \"published_at\": \"2026-12-17T17:43:09Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"xzx34/PaperDraw\", \"source_url\": \"https://github.com/xzx34/PaperDraw\", \"published_at\": \"2026-12-16T21:50:17Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Memory」相关公开信号进行汇总，系统将其判定为“疑似爆发”（M5.0）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 15 个。代表性目标包括flufy3d/MemKernel、GenesysBrainLLD/brain_core、Sudhendra/pretrain-index、zhu-j-faceonlive/Chotu-TTS、thom-heinrich/piratecontextprotocol等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 8 条。开源侧 24 小时 star 增量约为 1311，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到MCP、RAG等线索，方法提及 7 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。机构与账号层面，相关信号涉及OpenAI、Sudhendra、zhu-j-faceonlive、thom-heinrich、Bndrwe、51bodila、xzx34、huizhi-ai，累计提及 17 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察agents、code、mcp、claude、codex、knowledge、sources、llm等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.7。",
+          "signal_takeaways": [
+            "总体判断：Memory 本轮由论文 0 条、GitHub 项目 15 个共同构成观测基础，当前强度为“疑似爆发”（M5.0）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向MCP、RAG、agents、code、claude、codex等线索，代表条目包括flufy3d/MemKernel、GenesysBrainLLD/brain_core、Sudhendra/pretrain-index、zhu-j-faceonlive/Chotu-TTS，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 15 个 GitHub 项目，24 小时 star 增量约 1311，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 7 次、数据集/Benchmark 相关提及 0 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及OpenAI、Sudhendra、zhu-j-faceonlive、thom-heinrich、Bndrwe、51bodila，累计提及 17 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 8 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察agents、code、mcp、claude、codex、knowledge、sources、llm是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "flufy3d/MemKernel",
+                "url": "https://github.com/flufy3d/MemKernel",
+                "source": "github",
+                "reason": "命中 memory，匹配分 0.35，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "GenesysBrainLLD/brain_core",
+                "url": "https://github.com/GenesysBrainLLD/brain_core",
+                "source": "github",
+                "reason": "命中 memory，匹配分 0.35，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "Sudhendra/pretrain-index",
+                "url": "https://github.com/Sudhendra/pretrain-index",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "zhu-j-faceonlive/Chotu-TTS",
+                "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "thom-heinrich/piratecontextprotocol",
+                "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "Bndrwe/bob",
+                "url": "https://github.com/Bndrwe/bob",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "51bodila/101-percent-of-astra-6.3",
+                "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "xzx34/PaperDraw",
+                "url": "https://github.com/xzx34/PaperDraw",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "MiG-NJU/MiniSkydive",
+                "url": "https://github.com/MiG-NJU/MiniSkydive",
+                "source": "github",
+                "reason": "关联到该热点的原始信号链接。"
+              },
+              {
+                "title": "facebookresearch/RoLT",
+                "url": "https://github.com/facebookresearch/RoLT",
+                "source": "github",
+                "reason": "关联到该热点的原始信号链接。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "flufy3d/MemKernel",
+              "source_url": "https://github.com/flufy3d/MemKernel",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.35,
+              "matched_terms": [
+                "memory"
+              ],
+              "why_included": "命中 memory，匹配分 0.35，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "GenesysBrainLLD/brain_core",
+              "source_url": "https://github.com/GenesysBrainLLD/brain_core",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.35,
+              "matched_terms": [
+                "memory"
+              ],
+              "why_included": "命中 memory，匹配分 0.35，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "Sudhendra/pretrain-index",
+              "source_url": "https://github.com/Sudhendra/pretrain-index",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "zhu-j-faceonlive/Chotu-TTS",
+              "source_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "thom-heinrich/piratecontextprotocol",
+              "source_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "Bndrwe/bob",
+              "source_url": "https://github.com/Bndrwe/bob",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "51bodila/101-percent-of-astra-6.3",
+              "source_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "xzx34/PaperDraw",
+              "source_url": "https://github.com/xzx34/PaperDraw",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 15 个。",
+            "focus_terms": [
+              "MCP",
+              "RAG",
+              "agents",
+              "code",
+              "claude",
+              "codex",
+              "knowledge",
+              "sources"
+            ],
+            "representative_titles": [
+              "flufy3d/MemKernel",
+              "GenesysBrainLLD/brain_core",
+              "Sudhendra/pretrain-index",
+              "zhu-j-faceonlive/Chotu-TTS",
+              "thom-heinrich/piratecontextprotocol"
+            ],
+            "related_institutions": [
+              "OpenAI",
+              "Sudhendra",
+              "zhu-j-faceonlive",
+              "thom-heinrich",
+              "Bndrwe",
+              "51bodila",
+              "xzx34",
+              "huizhi-ai"
+            ],
+            "paper_count": 0,
+            "repo_count": 15,
+            "github_star_delta": 1311,
+            "method_mentions": 7,
+            "dataset_mentions": 0,
+            "institution_mentions": 17
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-23T11"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-23T11:32:59.186906+00:00",
+      "dedupe_key": "trend:Memory:2026-12-23:疑似爆发",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
     }
   ]
 }
