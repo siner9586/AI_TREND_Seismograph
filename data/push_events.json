@@ -737492,6 +737492,842 @@
           "reason": "PUSH_WEBHOOK_URL not configured"
         }
       ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Robotics",
+      "magnitude": 4.84,
+      "severity_label": "疑似爆发",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Robotics",
+          "title": "Robotics 出现疑似爆发",
+          "magnitude": 4.84,
+          "severity_label": "疑似爆发",
+          "summary": "Robotics 在当前窗口内出现 0 条论文信号和 7 个 GitHub 项目信号，来源覆盖 repo，系统判定为疑似爆发。",
+          "calculation_summary": "magnitude=4.84，burst=4.614，growth_rate=-0.943，z_score=-7.144，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 7 个",
+            "24h star 增量 78",
+            "方法提及：VLA, MoE",
+            "数据集/Benchmark：LIBERO",
+            "机构集中：wikieden, dyno-lang, Litchi-AI"
+          ],
+          "metrics": {
+            "current_1h_count": 7,
+            "current_24h_count": 7,
+            "current_72h_count": 7,
+            "current_7d_count": 7,
+            "baseline_daily_avg_30d": 140.0,
+            "baseline_daily_std_30d": 17.618,
+            "baseline_72h_avg_30d": 420.0,
+            "growth_rate": -0.943,
+            "z_score": -7.144,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.436,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.143,
+            "institution_signal_score": 0.314,
+            "dataset_signal_score": 0.416,
+            "method_signal_score": 0.762,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 7,
+            "github_star_delta": 78,
+            "method_mentions": 3,
+            "dataset_mentions": 1,
+            "institution_mentions": 7,
+            "burst_score": 4.614,
+            "low_history_confidence": false,
+            "magnitude": 4.84
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "SuhZhang/AsyncRUA",
+              "source_url": "https://github.com/SuhZhang/AsyncRUA",
+              "published_at": "2026-12-21T16:41:39Z",
+              "match_score": 0.517,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": [
+                "LIBERO"
+              ]
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "DeLin1001/RUADive",
+              "source_url": "https://github.com/DeLin1001/RUADive",
+              "published_at": "2026-12-20T07:28:25Z",
+              "match_score": 0.417,
+              "matched_keywords": [
+                "manipulation"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "wikieden/EmbodiedRT",
+              "source_url": "https://github.com/wikieden/EmbodiedRT",
+              "published_at": "2026-12-20T10:50:42Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "dyno-lang/dyno",
+              "source_url": "https://github.com/dyno-lang/dyno",
+              "published_at": "2026-12-24T13:57:27Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "Litchi-AI/LitchiCore",
+              "source_url": "https://github.com/Litchi-AI/LitchiCore",
+              "published_at": "2026-12-22T08:30:46Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robot learning"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "WayneJin0918/LatentLab",
+              "source_url": "https://github.com/WayneJin0918/LatentLab",
+              "published_at": "2026-12-18T11:25:52Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "TarunTomar122/open-pi",
+              "source_url": "https://github.com/TarunTomar122/open-pi",
+              "published_at": "2026-12-20T06:37:18Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/DeLin1001/RUADive",
+            "https://github.com/Litchi-AI/LitchiCore",
+            "https://github.com/SuhZhang/AsyncRUA",
+            "https://github.com/TarunTomar122/open-pi",
+            "https://github.com/WayneJin0918/LatentLab",
+            "https://github.com/dyno-lang/dyno",
+            "https://github.com/wikieden/EmbodiedRT"
+          ],
+          "related_methods": [
+            "VLA",
+            "MoE"
+          ],
+          "related_datasets": [
+            "LIBERO"
+          ],
+          "related_institutions": [
+            "wikieden",
+            "dyno-lang",
+            "Litchi-AI",
+            "WayneJin0918",
+            "SuhZhang",
+            "DeLin1001",
+            "TarunTomar122"
+          ],
+          "suggested_watch_keywords": [
+            "robotics",
+            "robot",
+            "open",
+            "embodied-ai",
+            "vla",
+            "wikieden",
+            "embodiedrt",
+            "rust-first"
+          ],
+          "confidence": 0.72,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "Benchmark 爆发",
+            "数据集升温",
+            "机构集中",
+            "开源驱动",
+            "Watchlist 命中"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Robotics:2026-12-25:疑似爆发",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"SuhZhang/AsyncRUA\", \"source_url\": \"https://github.com/SuhZhang/AsyncRUA\", \"published_at\": \"2026-12-21T16:41:39Z\", \"match_score\": 0.517, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": [\"LIBERO\"]}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"DeLin1001/RUADive\", \"source_url\": \"https://github.com/DeLin1001/RUADive\", \"published_at\": \"2026-12-20T07:28:25Z\", \"match_score\": 0.417, \"matched_keywords\": [\"manipulation\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"wikieden/EmbodiedRT\", \"source_url\": \"https://github.com/wikieden/EmbodiedRT\", \"published_at\": \"2026-12-20T10:50:42Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"dyno-lang/dyno\", \"source_url\": \"https://github.com/dyno-lang/dyno\", \"published_at\": \"2026-12-24T13:57:27Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"Litchi-AI/LitchiCore\", \"source_url\": \"https://github.com/Litchi-AI/LitchiCore\", \"published_at\": \"2026-12-22T08:30:46Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robot learning\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"WayneJin0918/LatentLab\", \"source_url\": \"https://github.com/WayneJin0918/LatentLab\", \"published_at\": \"2026-12-18T11:25:52Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"TarunTomar122/open-pi\", \"source_url\": \"https://github.com/TarunTomar122/open-pi\", \"published_at\": \"2026-12-20T06:37:18Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Robotics」相关公开信号进行汇总，系统将其判定为“疑似爆发”（M4.8）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 7 个。代表性目标包括SuhZhang/AsyncRUA、DeLin1001/RUADive、wikieden/EmbodiedRT、dyno-lang/dyno、Litchi-AI/LitchiCore等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 7 条。开源侧 24 小时 star 增量约为 78，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到VLA、MoE等线索，方法提及 3 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。数据集或 Benchmark 层面出现LIBERO等信号，累计提及 1 次，可作为判断研究评测侧是否跟进的重要线索。机构与账号层面，相关信号涉及wikieden、dyno-lang、Litchi-AI、WayneJin0918、SuhZhang、DeLin1001、TarunTomar122，累计提及 7 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察robotics、robot、open、embodied-ai、vla、wikieden、embodiedrt、rust-first等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.7。",
+          "signal_takeaways": [
+            "总体判断：Robotics 本轮由论文 0 条、GitHub 项目 7 个共同构成观测基础，当前强度为“疑似爆发”（M4.8）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向VLA、MoE、LIBERO、robotics、robot、open等线索，代表条目包括SuhZhang/AsyncRUA、DeLin1001/RUADive、wikieden/EmbodiedRT、dyno-lang/dyno，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 7 个 GitHub 项目，24 小时 star 增量约 78，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 3 次、数据集/Benchmark 相关提及 1 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及wikieden、dyno-lang、Litchi-AI、WayneJin0918、SuhZhang、DeLin1001，累计提及 7 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 7 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察robotics、robot、open、embodied-ai、vla、wikieden、embodiedrt、rust-first是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "SuhZhang/AsyncRUA",
+                "url": "https://github.com/SuhZhang/AsyncRUA",
+                "source": "github",
+                "reason": "命中 robotics、LIBERO，匹配分 0.517，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "DeLin1001/RUADive",
+                "url": "https://github.com/DeLin1001/RUADive",
+                "source": "github",
+                "reason": "命中 manipulation，匹配分 0.417，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "wikieden/EmbodiedRT",
+                "url": "https://github.com/wikieden/EmbodiedRT",
+                "source": "github",
+                "reason": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "dyno-lang/dyno",
+                "url": "https://github.com/dyno-lang/dyno",
+                "source": "github",
+                "reason": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "Litchi-AI/LitchiCore",
+                "url": "https://github.com/Litchi-AI/LitchiCore",
+                "source": "github",
+                "reason": "命中 robot learning，匹配分 0.333，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "WayneJin0918/LatentLab",
+                "url": "https://github.com/WayneJin0918/LatentLab",
+                "source": "github",
+                "reason": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "TarunTomar122/open-pi",
+                "url": "https://github.com/TarunTomar122/open-pi",
+                "source": "github",
+                "reason": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "SuhZhang/AsyncRUA",
+              "source_url": "https://github.com/SuhZhang/AsyncRUA",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.517,
+              "matched_terms": [
+                "robotics",
+                "LIBERO"
+              ],
+              "why_included": "命中 robotics、LIBERO，匹配分 0.517，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "DeLin1001/RUADive",
+              "source_url": "https://github.com/DeLin1001/RUADive",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.417,
+              "matched_terms": [
+                "manipulation"
+              ],
+              "why_included": "命中 manipulation，匹配分 0.417，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "wikieden/EmbodiedRT",
+              "source_url": "https://github.com/wikieden/EmbodiedRT",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robotics"
+              ],
+              "why_included": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "dyno-lang/dyno",
+              "source_url": "https://github.com/dyno-lang/dyno",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robotics"
+              ],
+              "why_included": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "Litchi-AI/LitchiCore",
+              "source_url": "https://github.com/Litchi-AI/LitchiCore",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robot learning"
+              ],
+              "why_included": "命中 robot learning，匹配分 0.333，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "WayneJin0918/LatentLab",
+              "source_url": "https://github.com/WayneJin0918/LatentLab",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robotics"
+              ],
+              "why_included": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "TarunTomar122/open-pi",
+              "source_url": "https://github.com/TarunTomar122/open-pi",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robotics"
+              ],
+              "why_included": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 7 个。",
+            "focus_terms": [
+              "VLA",
+              "MoE",
+              "LIBERO",
+              "robotics",
+              "robot",
+              "open",
+              "embodied-ai",
+              "wikieden"
+            ],
+            "representative_titles": [
+              "SuhZhang/AsyncRUA",
+              "DeLin1001/RUADive",
+              "wikieden/EmbodiedRT",
+              "dyno-lang/dyno",
+              "Litchi-AI/LitchiCore"
+            ],
+            "related_institutions": [
+              "wikieden",
+              "dyno-lang",
+              "Litchi-AI",
+              "WayneJin0918",
+              "SuhZhang",
+              "DeLin1001",
+              "TarunTomar122"
+            ],
+            "paper_count": 0,
+            "repo_count": 7,
+            "github_star_delta": 78,
+            "method_mentions": 3,
+            "dataset_mentions": 1,
+            "institution_mentions": 7
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-25T19"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-25T19:53:59.545792+00:00",
+      "dedupe_key": "trend:Robotics:2026-12-25:疑似爆发",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Multimodal",
+      "magnitude": 4.31,
+      "severity_label": "疑似爆发",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Multimodal",
+          "title": "Multimodal 出现疑似爆发",
+          "magnitude": 4.31,
+          "severity_label": "疑似爆发",
+          "summary": "Multimodal 在当前窗口内出现 0 条论文信号和 1 个 GitHub 项目信号，来源覆盖 repo，系统判定为疑似爆发。",
+          "calculation_summary": "magnitude=4.31，burst=3.042，growth_rate=-0.967，z_score=-2.346，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 1 个",
+            "24h star 增量 15",
+            "方法提及：MCP",
+            "机构集中：Sudhendra"
+          ],
+          "metrics": {
+            "current_1h_count": 1,
+            "current_24h_count": 1,
+            "current_72h_count": 1,
+            "current_7d_count": 1,
+            "baseline_daily_avg_30d": 59.774,
+            "baseline_daily_std_30d": 24.055,
+            "baseline_72h_avg_30d": 179.321,
+            "growth_rate": -0.967,
+            "z_score": -2.346,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 2.661,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 1.0,
+            "institution_signal_score": 1.099,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 0.381,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 1,
+            "github_star_delta": 15,
+            "method_mentions": 1,
+            "dataset_mentions": 0,
+            "institution_mentions": 1,
+            "burst_score": 3.042,
+            "low_history_confidence": false,
+            "magnitude": 4.31
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "Sudhendra/pretrain-index",
+              "source_url": "https://github.com/Sudhendra/pretrain-index",
+              "published_at": "2026-12-19T21:14:14Z",
+              "match_score": 0.313,
+              "matched_keywords": [
+                "multimodal"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/Sudhendra/pretrain-index"
+          ],
+          "related_methods": [
+            "MCP"
+          ],
+          "related_datasets": [],
+          "related_institutions": [
+            "Sudhendra"
+          ],
+          "suggested_watch_keywords": [
+            "mcp",
+            "sudhendra",
+            "pretrain-index",
+            "markdown-first",
+            "pre-training",
+            "knowledge",
+            "base",
+            "lite-graph"
+          ],
+          "confidence": 0.43,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "机构集中",
+            "开源驱动"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Multimodal:2026-12-25:疑似爆发",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"Sudhendra/pretrain-index\", \"source_url\": \"https://github.com/Sudhendra/pretrain-index\", \"published_at\": \"2026-12-19T21:14:14Z\", \"match_score\": 0.313, \"matched_keywords\": [\"multimodal\"], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Multimodal」相关公开信号进行汇总，系统将其判定为“疑似爆发”（M4.3）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 1 个。代表性目标包括Sudhendra/pretrain-index等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 1 条。开源侧 24 小时 star 增量约为 15，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到MCP等线索，方法提及 1 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。机构与账号层面，相关信号涉及Sudhendra，累计提及 1 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察mcp、sudhendra、pretrain-index、markdown-first、pre-training、knowledge、base、lite-graph等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.4。",
+          "signal_takeaways": [
+            "总体判断：Multimodal 本轮由论文 0 条、GitHub 项目 1 个共同构成观测基础，当前强度为“疑似爆发”（M4.3）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向MCP、sudhendra、pretrain-index、markdown-first、pre-training、knowledge等线索，代表条目包括Sudhendra/pretrain-index，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 1 个 GitHub 项目，24 小时 star 增量约 15，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 1 次、数据集/Benchmark 相关提及 0 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及Sudhendra，累计提及 1 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 1 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察mcp、sudhendra、pretrain-index、markdown-first、pre-training、knowledge、base、lite-graph是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "Sudhendra/pretrain-index",
+                "url": "https://github.com/Sudhendra/pretrain-index",
+                "source": "github",
+                "reason": "命中 multimodal，匹配分 0.313，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "Sudhendra/pretrain-index",
+              "source_url": "https://github.com/Sudhendra/pretrain-index",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.313,
+              "matched_terms": [
+                "multimodal"
+              ],
+              "why_included": "命中 multimodal，匹配分 0.313，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 1 个。",
+            "focus_terms": [
+              "MCP",
+              "sudhendra",
+              "pretrain-index",
+              "markdown-first",
+              "pre-training",
+              "knowledge",
+              "base",
+              "lite-graph"
+            ],
+            "representative_titles": [
+              "Sudhendra/pretrain-index"
+            ],
+            "related_institutions": [
+              "Sudhendra"
+            ],
+            "paper_count": 0,
+            "repo_count": 1,
+            "github_star_delta": 15,
+            "method_mentions": 1,
+            "dataset_mentions": 0,
+            "institution_mentions": 1
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-25T19"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-25T19:53:59.545792+00:00",
+      "dedupe_key": "trend:Multimodal:2026-12-25:疑似爆发",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "AI Coding",
+      "magnitude": 4.12,
+      "severity_label": "疑似爆发",
+      "payload_json": {
+        "hotspot": {
+          "topic": "AI Coding",
+          "title": "AI Coding 出现疑似爆发",
+          "magnitude": 4.12,
+          "severity_label": "疑似爆发",
+          "summary": "AI Coding 在当前窗口内出现 0 条论文信号和 4 个 GitHub 项目信号，来源覆盖 repo，系统判定为疑似爆发。",
+          "calculation_summary": "magnitude=4.12，burst=3.129，growth_rate=-0.969，z_score=-2.672，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 4 个",
+            "24h star 增量 233",
+            "机构集中：gwevans, casoukmilert, tt-a1i"
+          ],
+          "metrics": {
+            "current_1h_count": 4,
+            "current_24h_count": 4,
+            "current_72h_count": 4,
+            "current_7d_count": 4,
+            "baseline_daily_avg_30d": 160.438,
+            "baseline_daily_std_30d": 57.55,
+            "baseline_72h_avg_30d": 481.315,
+            "growth_rate": -0.969,
+            "z_score": -2.672,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.129,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.25,
+            "institution_signal_score": 0.448,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 0.0,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 4,
+            "github_star_delta": 233,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 4,
+            "burst_score": 3.129,
+            "low_history_confidence": false,
+            "magnitude": 4.12
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "tt-a1i/html-canvas",
+              "source_url": "https://github.com/tt-a1i/html-canvas",
+              "published_at": "2026-12-19T06:29:35Z",
+              "match_score": 0.417,
+              "matched_keywords": [
+                "coding agent"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "margaretthompson1990/claude-code-skills",
+              "source_url": "https://github.com/margaretthompson1990/claude-code-skills",
+              "published_at": "2026-12-22T22:52:13Z",
+              "match_score": 0.417,
+              "matched_keywords": [
+                "coding agent"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "gwevans/skills",
+              "source_url": "https://github.com/gwevans/skills",
+              "published_at": "2026-12-22T23:08:52Z",
+              "match_score": 0.083,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "casoukmilert/ponytail",
+              "source_url": "https://github.com/casoukmilert/ponytail",
+              "published_at": "2026-12-18T20:08:19Z",
+              "match_score": 0.083,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/casoukmilert/ponytail",
+            "https://github.com/gwevans/skills",
+            "https://github.com/margaretthompson1990/claude-code-skills",
+            "https://github.com/tt-a1i/html-canvas"
+          ],
+          "related_methods": [],
+          "related_datasets": [],
+          "related_institutions": [
+            "gwevans",
+            "casoukmilert",
+            "tt-a1i",
+            "margaretthompson1990"
+          ],
+          "suggested_watch_keywords": [
+            "coding",
+            "agent",
+            "skills",
+            "skill",
+            "your",
+            "claude",
+            "code",
+            "gwevans"
+          ],
+          "confidence": 0.61,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "机构集中",
+            "开源驱动",
+            "Watchlist 命中"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:AI Coding:2026-12-25:疑似爆发",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"tt-a1i/html-canvas\", \"source_url\": \"https://github.com/tt-a1i/html-canvas\", \"published_at\": \"2026-12-19T06:29:35Z\", \"match_score\": 0.417, \"matched_keywords\": [\"coding agent\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"margaretthompson1990/claude-code-skills\", \"source_url\": \"https://github.com/margaretthompson1990/claude-code-skills\", \"published_at\": \"2026-12-22T22:52:13Z\", \"match_score\": 0.417, \"matched_keywords\": [\"coding agent\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"gwevans/skills\", \"source_url\": \"https://github.com/gwevans/skills\", \"published_at\": \"2026-12-22T23:08:52Z\", \"match_score\": 0.083, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"casoukmilert/ponytail\", \"source_url\": \"https://github.com/casoukmilert/ponytail\", \"published_at\": \"2026-12-18T20:08:19Z\", \"match_score\": 0.083, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「AI Coding」相关公开信号进行汇总，系统将其判定为“疑似爆发”（M4.1）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 4 个。代表性目标包括tt-a1i/html-canvas、margaretthompson1990/claude-code-skills、gwevans/skills、casoukmilert/ponytail等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 4 条。开源侧 24 小时 star 增量约为 233，说明该方向至少在短期工程关注度上出现了可观察的聚集。机构与账号层面，相关信号涉及gwevans、casoukmilert、tt-a1i、margaretthompson1990，累计提及 4 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察coding、agent、skills、skill、your、claude、code、gwevans等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.6。",
+          "signal_takeaways": [
+            "总体判断：AI Coding 本轮由论文 0 条、GitHub 项目 4 个共同构成观测基础，当前强度为“疑似爆发”（M4.1）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向coding、agent、skills、skill、your、claude等线索，代表条目包括tt-a1i/html-canvas、margaretthompson1990/claude-code-skills、gwevans/skills、casoukmilert/ponytail，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 4 个 GitHub 项目，24 小时 star 增量约 233，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "机构与账号归纳：相关信号涉及gwevans、casoukmilert、tt-a1i、margaretthompson1990，累计提及 4 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 4 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察coding、agent、skills、skill、your、claude、code、gwevans是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "tt-a1i/html-canvas",
+                "url": "https://github.com/tt-a1i/html-canvas",
+                "source": "github",
+                "reason": "命中 coding agent，匹配分 0.417，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "margaretthompson1990/claude-code-skills",
+                "url": "https://github.com/margaretthompson1990/claude-code-skills",
+                "source": "github",
+                "reason": "命中 coding agent，匹配分 0.417，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "gwevans/skills",
+                "url": "https://github.com/gwevans/skills",
+                "source": "github",
+                "reason": "匹配分 0.083，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "casoukmilert/ponytail",
+                "url": "https://github.com/casoukmilert/ponytail",
+                "source": "github",
+                "reason": "匹配分 0.083，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "tt-a1i/html-canvas",
+              "source_url": "https://github.com/tt-a1i/html-canvas",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.417,
+              "matched_terms": [
+                "coding agent"
+              ],
+              "why_included": "命中 coding agent，匹配分 0.417，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "margaretthompson1990/claude-code-skills",
+              "source_url": "https://github.com/margaretthompson1990/claude-code-skills",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.417,
+              "matched_terms": [
+                "coding agent"
+              ],
+              "why_included": "命中 coding agent，匹配分 0.417，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "gwevans/skills",
+              "source_url": "https://github.com/gwevans/skills",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.083,
+              "matched_terms": [],
+              "why_included": "匹配分 0.083，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "casoukmilert/ponytail",
+              "source_url": "https://github.com/casoukmilert/ponytail",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.083,
+              "matched_terms": [],
+              "why_included": "匹配分 0.083，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 4 个。",
+            "focus_terms": [
+              "coding",
+              "agent",
+              "skills",
+              "skill",
+              "your",
+              "claude",
+              "code",
+              "gwevans"
+            ],
+            "representative_titles": [
+              "tt-a1i/html-canvas",
+              "margaretthompson1990/claude-code-skills",
+              "gwevans/skills",
+              "casoukmilert/ponytail"
+            ],
+            "related_institutions": [
+              "gwevans",
+              "casoukmilert",
+              "tt-a1i",
+              "margaretthompson1990"
+            ],
+            "paper_count": 0,
+            "repo_count": 4,
+            "github_star_delta": 233,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 4
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-25T19"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-25T19:53:59.545792+00:00",
+      "dedupe_key": "trend:AI Coding:2026-12-25:疑似爆发",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
     }
   ]
 }
