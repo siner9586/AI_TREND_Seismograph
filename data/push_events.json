@@ -741824,6 +741824,576 @@
           "reason": "PUSH_WEBHOOK_URL not configured"
         }
       ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Evaluation",
+      "magnitude": 4.9,
+      "severity_label": "疑似爆发",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Evaluation",
+          "title": "Evaluation 出现疑似爆发",
+          "magnitude": 4.9,
+          "severity_label": "疑似爆发",
+          "summary": "Evaluation 在当前窗口内出现 0 条论文信号和 2 个 GitHub 项目信号，来源覆盖 repo，系统判定为疑似爆发。",
+          "calculation_summary": "magnitude=4.9，burst=3.919，growth_rate=-0.962，z_score=-2.691，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 2 个",
+            "24h star 增量 51",
+            "机构集中：orlovbeatriz211, mamingyu0829"
+          ],
+          "metrics": {
+            "current_1h_count": 2,
+            "current_24h_count": 2,
+            "current_72h_count": 2,
+            "current_7d_count": 2,
+            "baseline_daily_avg_30d": 78.667,
+            "baseline_daily_std_30d": 27.487,
+            "baseline_72h_avg_30d": 236.0,
+            "growth_rate": -0.962,
+            "z_score": -2.691,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.919,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.5,
+            "institution_signal_score": 0.693,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 0.0,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 2,
+            "github_star_delta": 51,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 2,
+            "burst_score": 3.919,
+            "low_history_confidence": true,
+            "magnitude": 4.9
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "orlovbeatriz211/arize-phoenix",
+              "source_url": "https://github.com/orlovbeatriz211/arize-phoenix",
+              "published_at": "2026-12-22T22:44:39Z",
+              "match_score": 0.6,
+              "matched_keywords": [
+                "evals",
+                "evaluation"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "mamingyu0829/CORE-EAI",
+              "source_url": "https://github.com/mamingyu0829/CORE-EAI",
+              "published_at": "2026-12-23T07:30:38Z",
+              "match_score": 0.3,
+              "matched_keywords": [
+                "evaluation"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/mamingyu0829/CORE-EAI",
+            "https://github.com/orlovbeatriz211/arize-phoenix"
+          ],
+          "related_methods": [],
+          "related_datasets": [],
+          "related_institutions": [
+            "orlovbeatriz211",
+            "mamingyu0829"
+          ],
+          "suggested_watch_keywords": [
+            "arize-phoenix",
+            "arize",
+            "phoenix",
+            "orlovbeatriz211",
+            "open-source",
+            "llm",
+            "observability",
+            "evaluation"
+          ],
+          "confidence": 0.34,
+          "caveats": [
+            "历史样本不足 30 天，基线置信度较低。"
+          ],
+          "tags": [
+            "GitHub 暴涨",
+            "机构集中",
+            "开源驱动",
+            "低置信度",
+            "历史不足",
+            "Watchlist 命中"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Evaluation:2026-12-26:疑似爆发",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"orlovbeatriz211/arize-phoenix\", \"source_url\": \"https://github.com/orlovbeatriz211/arize-phoenix\", \"published_at\": \"2026-12-22T22:44:39Z\", \"match_score\": 0.6, \"matched_keywords\": [\"evals\", \"evaluation\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"mamingyu0829/CORE-EAI\", \"source_url\": \"https://github.com/mamingyu0829/CORE-EAI\", \"published_at\": \"2026-12-23T07:30:38Z\", \"match_score\": 0.3, \"matched_keywords\": [\"evaluation\"], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Evaluation」相关公开信号进行汇总，系统将其判定为“疑似爆发”（M4.9）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 2 个。代表性目标包括orlovbeatriz211/arize-phoenix、mamingyu0829/CORE-EAI等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 2 条。开源侧 24 小时 star 增量约为 51，说明该方向至少在短期工程关注度上出现了可观察的聚集。机构与账号层面，相关信号涉及orlovbeatriz211、mamingyu0829，累计提及 2 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察arize-phoenix、arize、phoenix、orlovbeatriz211、open-source、llm、observability、evaluation等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.3。需要注意的是，历史样本不足 30 天，基线置信度较低。",
+          "signal_takeaways": [
+            "总体判断：Evaluation 本轮由论文 0 条、GitHub 项目 2 个共同构成观测基础，当前强度为“疑似爆发”（M4.9）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向arize-phoenix、arize、phoenix、orlovbeatriz211、open-source、llm等线索，代表条目包括orlovbeatriz211/arize-phoenix、mamingyu0829/CORE-EAI，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 2 个 GitHub 项目，24 小时 star 增量约 51，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "机构与账号归纳：相关信号涉及orlovbeatriz211、mamingyu0829，累计提及 2 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 2 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察arize-phoenix、arize、phoenix、orlovbeatriz211、open-source、llm、observability、evaluation是否继续出现。当前置信度为 0.3，同时需要注意：历史样本不足 30 天，基线置信度较低。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "orlovbeatriz211/arize-phoenix",
+                "url": "https://github.com/orlovbeatriz211/arize-phoenix",
+                "source": "github",
+                "reason": "命中 evals、evaluation，匹配分 0.6，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "mamingyu0829/CORE-EAI",
+                "url": "https://github.com/mamingyu0829/CORE-EAI",
+                "source": "github",
+                "reason": "命中 evaluation，匹配分 0.3，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "orlovbeatriz211/arize-phoenix",
+              "source_url": "https://github.com/orlovbeatriz211/arize-phoenix",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.6,
+              "matched_terms": [
+                "evals",
+                "evaluation"
+              ],
+              "why_included": "命中 evals、evaluation，匹配分 0.6，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "mamingyu0829/CORE-EAI",
+              "source_url": "https://github.com/mamingyu0829/CORE-EAI",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.3,
+              "matched_terms": [
+                "evaluation"
+              ],
+              "why_included": "命中 evaluation，匹配分 0.3，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 2 个。",
+            "focus_terms": [
+              "arize-phoenix",
+              "arize",
+              "phoenix",
+              "orlovbeatriz211",
+              "open-source",
+              "llm",
+              "observability",
+              "evaluation"
+            ],
+            "representative_titles": [
+              "orlovbeatriz211/arize-phoenix",
+              "mamingyu0829/CORE-EAI"
+            ],
+            "related_institutions": [
+              "orlovbeatriz211",
+              "mamingyu0829"
+            ],
+            "paper_count": 0,
+            "repo_count": 2,
+            "github_star_delta": 51,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 2
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-26T13"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-26T13:14:37.404488+00:00",
+      "dedupe_key": "trend:Evaluation:2026-12-26:疑似爆发",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Robotics",
+      "magnitude": 4.86,
+      "severity_label": "疑似爆发",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Robotics",
+          "title": "Robotics 出现疑似爆发",
+          "magnitude": 4.86,
+          "severity_label": "疑似爆发",
+          "summary": "Robotics 在当前窗口内出现 0 条论文信号和 6 个 GitHub 项目信号，来源覆盖 repo，系统判定为疑似爆发。",
+          "calculation_summary": "magnitude=4.86，burst=4.549，growth_rate=-0.951，z_score=-6.94，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 6 个",
+            "24h star 增量 72",
+            "方法提及：VLA",
+            "数据集/Benchmark：LIBERO",
+            "机构集中：wikieden, dyno-lang, Litchi-AI"
+          ],
+          "metrics": {
+            "current_1h_count": 6,
+            "current_24h_count": 6,
+            "current_72h_count": 6,
+            "current_7d_count": 6,
+            "baseline_daily_avg_30d": 141.246,
+            "baseline_daily_std_30d": 18.488,
+            "baseline_72h_avg_30d": 423.738,
+            "growth_rate": -0.951,
+            "z_score": -6.94,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.529,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.167,
+            "institution_signal_score": 0.347,
+            "dataset_signal_score": 0.416,
+            "method_signal_score": 0.604,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 6,
+            "github_star_delta": 72,
+            "method_mentions": 2,
+            "dataset_mentions": 1,
+            "institution_mentions": 6,
+            "burst_score": 4.549,
+            "low_history_confidence": false,
+            "magnitude": 4.86
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "SuhZhang/AsyncRUA",
+              "source_url": "https://github.com/SuhZhang/AsyncRUA",
+              "published_at": "2026-12-21T16:41:39Z",
+              "match_score": 0.517,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": [
+                "LIBERO"
+              ]
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "DeLin1001/RUADive",
+              "source_url": "https://github.com/DeLin1001/RUADive",
+              "published_at": "2026-12-20T07:28:25Z",
+              "match_score": 0.417,
+              "matched_keywords": [
+                "manipulation"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "wikieden/EmbodiedRT",
+              "source_url": "https://github.com/wikieden/EmbodiedRT",
+              "published_at": "2026-12-20T10:50:42Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "dyno-lang/dyno",
+              "source_url": "https://github.com/dyno-lang/dyno",
+              "published_at": "2026-12-24T13:57:27Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "Litchi-AI/LitchiCore",
+              "source_url": "https://github.com/Litchi-AI/LitchiCore",
+              "published_at": "2026-12-22T08:30:46Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robot learning"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "TarunTomar122/open-pi",
+              "source_url": "https://github.com/TarunTomar122/open-pi",
+              "published_at": "2026-12-20T06:37:18Z",
+              "match_score": 0.333,
+              "matched_keywords": [
+                "robotics"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/DeLin1001/RUADive",
+            "https://github.com/Litchi-AI/LitchiCore",
+            "https://github.com/SuhZhang/AsyncRUA",
+            "https://github.com/TarunTomar122/open-pi",
+            "https://github.com/dyno-lang/dyno",
+            "https://github.com/wikieden/EmbodiedRT"
+          ],
+          "related_methods": [
+            "VLA"
+          ],
+          "related_datasets": [
+            "LIBERO"
+          ],
+          "related_institutions": [
+            "wikieden",
+            "dyno-lang",
+            "Litchi-AI",
+            "DeLin1001",
+            "SuhZhang",
+            "TarunTomar122"
+          ],
+          "suggested_watch_keywords": [
+            "robot",
+            "robotics",
+            "open",
+            "vla",
+            "wikieden",
+            "embodiedrt",
+            "rust-first",
+            "deterministic"
+          ],
+          "confidence": 0.72,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "Benchmark 爆发",
+            "数据集升温",
+            "机构集中",
+            "开源驱动",
+            "Watchlist 命中"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Robotics:2026-12-26:疑似爆发",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"SuhZhang/AsyncRUA\", \"source_url\": \"https://github.com/SuhZhang/AsyncRUA\", \"published_at\": \"2026-12-21T16:41:39Z\", \"match_score\": 0.517, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": [\"LIBERO\"]}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"DeLin1001/RUADive\", \"source_url\": \"https://github.com/DeLin1001/RUADive\", \"published_at\": \"2026-12-20T07:28:25Z\", \"match_score\": 0.417, \"matched_keywords\": [\"manipulation\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"wikieden/EmbodiedRT\", \"source_url\": \"https://github.com/wikieden/EmbodiedRT\", \"published_at\": \"2026-12-20T10:50:42Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"dyno-lang/dyno\", \"source_url\": \"https://github.com/dyno-lang/dyno\", \"published_at\": \"2026-12-24T13:57:27Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"Litchi-AI/LitchiCore\", \"source_url\": \"https://github.com/Litchi-AI/LitchiCore\", \"published_at\": \"2026-12-22T08:30:46Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robot learning\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"TarunTomar122/open-pi\", \"source_url\": \"https://github.com/TarunTomar122/open-pi\", \"published_at\": \"2026-12-20T06:37:18Z\", \"match_score\": 0.333, \"matched_keywords\": [\"robotics\"], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Robotics」相关公开信号进行汇总，系统将其判定为“疑似爆发”（M4.9）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 6 个。代表性目标包括SuhZhang/AsyncRUA、DeLin1001/RUADive、wikieden/EmbodiedRT、dyno-lang/dyno、Litchi-AI/LitchiCore等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 6 条。开源侧 24 小时 star 增量约为 72，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到VLA等线索，方法提及 2 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。数据集或 Benchmark 层面出现LIBERO等信号，累计提及 1 次，可作为判断研究评测侧是否跟进的重要线索。机构与账号层面，相关信号涉及wikieden、dyno-lang、Litchi-AI、DeLin1001、SuhZhang、TarunTomar122，累计提及 6 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察robot、robotics、open、vla、wikieden、embodiedrt、rust-first、deterministic等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.7。",
+          "signal_takeaways": [
+            "总体判断：Robotics 本轮由论文 0 条、GitHub 项目 6 个共同构成观测基础，当前强度为“疑似爆发”（M4.9）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向VLA、LIBERO、robot、robotics、open、wikieden等线索，代表条目包括SuhZhang/AsyncRUA、DeLin1001/RUADive、wikieden/EmbodiedRT、dyno-lang/dyno，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 6 个 GitHub 项目，24 小时 star 增量约 72，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 2 次、数据集/Benchmark 相关提及 1 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及wikieden、dyno-lang、Litchi-AI、DeLin1001、SuhZhang、TarunTomar122，累计提及 6 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 6 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察robot、robotics、open、vla、wikieden、embodiedrt、rust-first、deterministic是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "SuhZhang/AsyncRUA",
+                "url": "https://github.com/SuhZhang/AsyncRUA",
+                "source": "github",
+                "reason": "命中 robotics、LIBERO，匹配分 0.517，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "DeLin1001/RUADive",
+                "url": "https://github.com/DeLin1001/RUADive",
+                "source": "github",
+                "reason": "命中 manipulation，匹配分 0.417，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "wikieden/EmbodiedRT",
+                "url": "https://github.com/wikieden/EmbodiedRT",
+                "source": "github",
+                "reason": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "dyno-lang/dyno",
+                "url": "https://github.com/dyno-lang/dyno",
+                "source": "github",
+                "reason": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "Litchi-AI/LitchiCore",
+                "url": "https://github.com/Litchi-AI/LitchiCore",
+                "source": "github",
+                "reason": "命中 robot learning，匹配分 0.333，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "TarunTomar122/open-pi",
+                "url": "https://github.com/TarunTomar122/open-pi",
+                "source": "github",
+                "reason": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "SuhZhang/AsyncRUA",
+              "source_url": "https://github.com/SuhZhang/AsyncRUA",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.517,
+              "matched_terms": [
+                "robotics",
+                "LIBERO"
+              ],
+              "why_included": "命中 robotics、LIBERO，匹配分 0.517，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "DeLin1001/RUADive",
+              "source_url": "https://github.com/DeLin1001/RUADive",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.417,
+              "matched_terms": [
+                "manipulation"
+              ],
+              "why_included": "命中 manipulation，匹配分 0.417，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "wikieden/EmbodiedRT",
+              "source_url": "https://github.com/wikieden/EmbodiedRT",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robotics"
+              ],
+              "why_included": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "dyno-lang/dyno",
+              "source_url": "https://github.com/dyno-lang/dyno",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robotics"
+              ],
+              "why_included": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "Litchi-AI/LitchiCore",
+              "source_url": "https://github.com/Litchi-AI/LitchiCore",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robot learning"
+              ],
+              "why_included": "命中 robot learning，匹配分 0.333，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "TarunTomar122/open-pi",
+              "source_url": "https://github.com/TarunTomar122/open-pi",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.333,
+              "matched_terms": [
+                "robotics"
+              ],
+              "why_included": "命中 robotics，匹配分 0.333，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 6 个。",
+            "focus_terms": [
+              "VLA",
+              "LIBERO",
+              "robot",
+              "robotics",
+              "open",
+              "wikieden",
+              "embodiedrt",
+              "rust-first"
+            ],
+            "representative_titles": [
+              "SuhZhang/AsyncRUA",
+              "DeLin1001/RUADive",
+              "wikieden/EmbodiedRT",
+              "dyno-lang/dyno",
+              "Litchi-AI/LitchiCore"
+            ],
+            "related_institutions": [
+              "wikieden",
+              "dyno-lang",
+              "Litchi-AI",
+              "DeLin1001",
+              "SuhZhang",
+              "TarunTomar122"
+            ],
+            "paper_count": 0,
+            "repo_count": 6,
+            "github_star_delta": 72,
+            "method_mentions": 2,
+            "dataset_mentions": 1,
+            "institution_mentions": 6
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-26T13"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-26T13:14:37.404488+00:00",
+      "dedupe_key": "trend:Robotics:2026-12-26:疑似爆发",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
     }
   ]
 }
