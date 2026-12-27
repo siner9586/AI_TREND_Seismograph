@@ -747242,6 +747242,941 @@
           "reason": "PUSH_WEBHOOK_URL not configured"
         }
       ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Evaluation",
+      "magnitude": 5.24,
+      "severity_label": "强趋势震荡",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Evaluation",
+          "title": "Evaluation 出现强趋势震荡",
+          "magnitude": 5.24,
+          "severity_label": "强趋势震荡",
+          "summary": "Evaluation 在当前窗口内出现 0 条论文信号和 2 个 GitHub 项目信号，来源覆盖 repo，系统判定为强趋势震荡。",
+          "calculation_summary": "magnitude=5.24，burst=4.348，growth_rate=-0.962，z_score=-2.623，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 2 个",
+            "24h star 增量 141",
+            "机构集中：orlovbeatriz211, mamingyu0829"
+          ],
+          "metrics": {
+            "current_1h_count": 2,
+            "current_24h_count": 2,
+            "current_72h_count": 2,
+            "current_7d_count": 2,
+            "baseline_daily_avg_30d": 77.053,
+            "baseline_daily_std_30d": 27.617,
+            "baseline_72h_avg_30d": 231.158,
+            "growth_rate": -0.962,
+            "z_score": -2.623,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 4.348,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.5,
+            "institution_signal_score": 0.693,
+            "dataset_signal_score": 0.0,
+            "method_signal_score": 0.0,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 2,
+            "github_star_delta": 141,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 2,
+            "burst_score": 4.348,
+            "low_history_confidence": true,
+            "magnitude": 5.24
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "orlovbeatriz211/arize-phoenix",
+              "source_url": "https://github.com/orlovbeatriz211/arize-phoenix",
+              "published_at": "2026-12-22T22:44:39Z",
+              "match_score": 0.6,
+              "matched_keywords": [
+                "evals",
+                "evaluation"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "mamingyu0829/CORE-EAI",
+              "source_url": "https://github.com/mamingyu0829/CORE-EAI",
+              "published_at": "2026-12-23T07:30:38Z",
+              "match_score": 0.3,
+              "matched_keywords": [
+                "evaluation"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/mamingyu0829/CORE-EAI",
+            "https://github.com/orlovbeatriz211/arize-phoenix"
+          ],
+          "related_methods": [],
+          "related_datasets": [],
+          "related_institutions": [
+            "orlovbeatriz211",
+            "mamingyu0829"
+          ],
+          "suggested_watch_keywords": [
+            "arize-phoenix",
+            "arize",
+            "phoenix",
+            "orlovbeatriz211",
+            "open-source",
+            "llm",
+            "observability",
+            "evaluation"
+          ],
+          "confidence": 0.34,
+          "caveats": [
+            "历史样本不足 30 天，基线置信度较低。"
+          ],
+          "tags": [
+            "GitHub 暴涨",
+            "机构集中",
+            "开源驱动",
+            "低置信度",
+            "历史不足",
+            "Watchlist 命中"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Evaluation:2026-12-27:强趋势震荡",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"orlovbeatriz211/arize-phoenix\", \"source_url\": \"https://github.com/orlovbeatriz211/arize-phoenix\", \"published_at\": \"2026-12-22T22:44:39Z\", \"match_score\": 0.6, \"matched_keywords\": [\"evals\", \"evaluation\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"mamingyu0829/CORE-EAI\", \"source_url\": \"https://github.com/mamingyu0829/CORE-EAI\", \"published_at\": \"2026-12-23T07:30:38Z\", \"match_score\": 0.3, \"matched_keywords\": [\"evaluation\"], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Evaluation」相关公开信号进行汇总，系统将其判定为“强趋势震荡”（M5.2）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 2 个。代表性目标包括orlovbeatriz211/arize-phoenix、mamingyu0829/CORE-EAI等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 2 条。开源侧 24 小时 star 增量约为 141，说明该方向至少在短期工程关注度上出现了可观察的聚集。机构与账号层面，相关信号涉及orlovbeatriz211、mamingyu0829，累计提及 2 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察arize-phoenix、arize、phoenix、orlovbeatriz211、open-source、llm、observability、evaluation等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.3。需要注意的是，历史样本不足 30 天，基线置信度较低。",
+          "signal_takeaways": [
+            "总体判断：Evaluation 本轮由论文 0 条、GitHub 项目 2 个共同构成观测基础，当前强度为“强趋势震荡”（M5.2）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向arize-phoenix、arize、phoenix、orlovbeatriz211、open-source、llm等线索，代表条目包括orlovbeatriz211/arize-phoenix、mamingyu0829/CORE-EAI，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 2 个 GitHub 项目，24 小时 star 增量约 141，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "机构与账号归纳：相关信号涉及orlovbeatriz211、mamingyu0829，累计提及 2 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 2 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察arize-phoenix、arize、phoenix、orlovbeatriz211、open-source、llm、observability、evaluation是否继续出现。当前置信度为 0.3，同时需要注意：历史样本不足 30 天，基线置信度较低。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "orlovbeatriz211/arize-phoenix",
+                "url": "https://github.com/orlovbeatriz211/arize-phoenix",
+                "source": "github",
+                "reason": "命中 evals、evaluation，匹配分 0.6，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "mamingyu0829/CORE-EAI",
+                "url": "https://github.com/mamingyu0829/CORE-EAI",
+                "source": "github",
+                "reason": "命中 evaluation，匹配分 0.3，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "orlovbeatriz211/arize-phoenix",
+              "source_url": "https://github.com/orlovbeatriz211/arize-phoenix",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.6,
+              "matched_terms": [
+                "evals",
+                "evaluation"
+              ],
+              "why_included": "命中 evals、evaluation，匹配分 0.6，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "mamingyu0829/CORE-EAI",
+              "source_url": "https://github.com/mamingyu0829/CORE-EAI",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.3,
+              "matched_terms": [
+                "evaluation"
+              ],
+              "why_included": "命中 evaluation，匹配分 0.3，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 2 个。",
+            "focus_terms": [
+              "arize-phoenix",
+              "arize",
+              "phoenix",
+              "orlovbeatriz211",
+              "open-source",
+              "llm",
+              "observability",
+              "evaluation"
+            ],
+            "representative_titles": [
+              "orlovbeatriz211/arize-phoenix",
+              "mamingyu0829/CORE-EAI"
+            ],
+            "related_institutions": [
+              "orlovbeatriz211",
+              "mamingyu0829"
+            ],
+            "paper_count": 0,
+            "repo_count": 2,
+            "github_star_delta": 141,
+            "method_mentions": 0,
+            "dataset_mentions": 0,
+            "institution_mentions": 2
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-27T13"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-27T13:26:48.576668+00:00",
+      "dedupe_key": "trend:Evaluation:2026-12-27:强趋势震荡",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Memory",
+      "magnitude": 5.04,
+      "severity_label": "强趋势震荡",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Memory",
+          "title": "Memory 出现强趋势震荡",
+          "magnitude": 5.04,
+          "severity_label": "强趋势震荡",
+          "summary": "Memory 在当前窗口内出现 0 条论文信号和 13 个 GitHub 项目信号，来源覆盖 repo，系统判定为强趋势震荡。",
+          "calculation_summary": "magnitude=5.04，burst=5.165，growth_rate=-0.961，z_score=-3.765，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 13 个",
+            "24h star 增量 2205",
+            "方法提及：RAG, MCP, Model Context Protocol",
+            "数据集/Benchmark：SWE-bench",
+            "机构集中：Yuvrajsoni7, prakratisingh1108-hash, thom-heinrich"
+          ],
+          "metrics": {
+            "current_1h_count": 13,
+            "current_24h_count": 13,
+            "current_72h_count": 13,
+            "current_7d_count": 13,
+            "baseline_daily_avg_30d": 357.895,
+            "baseline_daily_std_30d": 90.615,
+            "baseline_72h_avg_30d": 1073.684,
+            "growth_rate": -0.961,
+            "z_score": -3.765,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 3.483,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.077,
+            "institution_signal_score": 0.213,
+            "dataset_signal_score": 0.416,
+            "method_signal_score": 1.266,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 13,
+            "github_star_delta": 2205,
+            "method_mentions": 9,
+            "dataset_mentions": 1,
+            "institution_mentions": 14,
+            "burst_score": 5.165,
+            "low_history_confidence": false,
+            "magnitude": 5.04
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "masonzhou848/agno-agents",
+              "source_url": "https://github.com/masonzhou848/agno-agents",
+              "published_at": "2026-12-22T22:44:32Z",
+              "match_score": 0.35,
+              "matched_keywords": [
+                "memory"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "Yuvrajsoni7/EmoraAi",
+              "source_url": "https://github.com/Yuvrajsoni7/EmoraAi",
+              "published_at": "2026-12-23T16:27:42Z",
+              "match_score": 0.28,
+              "matched_keywords": [
+                "memory"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "prakratisingh1108-hash/VisionVoyagars",
+              "source_url": "https://github.com/prakratisingh1108-hash/VisionVoyagars",
+              "published_at": "2026-12-23T14:33:09Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "thom-heinrich/piratecontextprotocol",
+              "source_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+              "published_at": "2026-12-20T12:23:43Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "cachekernel2/openai-agents-sdk",
+              "source_url": "https://github.com/cachekernel2/openai-agents-sdk",
+              "published_at": "2026-12-22T23:33:57Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "pingdotgg/t3os",
+              "source_url": "https://github.com/pingdotgg/t3os",
+              "published_at": "2026-12-21T09:14:37Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "superdesk-one/superdesk",
+              "source_url": "https://github.com/superdesk-one/superdesk",
+              "published_at": "2026-12-20T10:29:22Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "gwevans/skills",
+              "source_url": "https://github.com/gwevans/skills",
+              "published_at": "2026-12-22T23:08:52Z",
+              "match_score": 0.07,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/Cli-red/autogen",
+            "https://github.com/Jtarasov78/baml-boundary",
+            "https://github.com/Yuvrajsoni7/EmoraAi",
+            "https://github.com/cachekernel2/openai-agents-sdk",
+            "https://github.com/gwevans/skills",
+            "https://github.com/krishnaghosh502/refact-ai",
+            "https://github.com/masonzhou848/agno-agents",
+            "https://github.com/naled1d07/metagpt",
+            "https://github.com/nugroho-jose/mcp-hub",
+            "https://github.com/pingdotgg/t3os",
+            "https://github.com/prakratisingh1108-hash/VisionVoyagars",
+            "https://github.com/superdesk-one/superdesk",
+            "https://github.com/thom-heinrich/piratecontextprotocol"
+          ],
+          "related_methods": [
+            "RAG",
+            "MCP",
+            "Model Context Protocol"
+          ],
+          "related_datasets": [
+            "SWE-bench"
+          ],
+          "related_institutions": [
+            "Yuvrajsoni7",
+            "prakratisingh1108-hash",
+            "thom-heinrich",
+            "OpenAI",
+            "cachekernel2",
+            "pingdotgg",
+            "superdesk-one",
+            "gwevans"
+          ],
+          "suggested_watch_keywords": [
+            "agents",
+            "multi-agent",
+            "context",
+            "agent",
+            "llm",
+            "your",
+            "framework",
+            "code"
+          ],
+          "confidence": 0.72,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "Benchmark 爆发",
+            "数据集升温",
+            "机构集中",
+            "开源驱动"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Memory:2026-12-27:强趋势震荡",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"masonzhou848/agno-agents\", \"source_url\": \"https://github.com/masonzhou848/agno-agents\", \"published_at\": \"2026-12-22T22:44:32Z\", \"match_score\": 0.35, \"matched_keywords\": [\"memory\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"Yuvrajsoni7/EmoraAi\", \"source_url\": \"https://github.com/Yuvrajsoni7/EmoraAi\", \"published_at\": \"2026-12-23T16:27:42Z\", \"match_score\": 0.28, \"matched_keywords\": [\"memory\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"prakratisingh1108-hash/VisionVoyagars\", \"source_url\": \"https://github.com/prakratisingh1108-hash/VisionVoyagars\", \"published_at\": \"2026-12-23T14:33:09Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"thom-heinrich/piratecontextprotocol\", \"source_url\": \"https://github.com/thom-heinrich/piratecontextprotocol\", \"published_at\": \"2026-12-20T12:23:43Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"cachekernel2/openai-agents-sdk\", \"source_url\": \"https://github.com/cachekernel2/openai-agents-sdk\", \"published_at\": \"2026-12-22T23:33:57Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"pingdotgg/t3os\", \"source_url\": \"https://github.com/pingdotgg/t3os\", \"published_at\": \"2026-12-21T09:14:37Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"superdesk-one/superdesk\", \"source_url\": \"https://github.com/superdesk-one/superdesk\", \"published_at\": \"2026-12-20T10:29:22Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"gwevans/skills\", \"source_url\": \"https://github.com/gwevans/skills\", \"published_at\": \"2026-12-22T23:08:52Z\", \"match_score\": 0.07, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Memory」相关公开信号进行汇总，系统将其判定为“强趋势震荡”（M5.0）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 13 个。代表性目标包括masonzhou848/agno-agents、Yuvrajsoni7/EmoraAi、prakratisingh1108-hash/VisionVoyagars、thom-heinrich/piratecontextprotocol、cachekernel2/openai-agents-sdk等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 8 条。开源侧 24 小时 star 增量约为 2205，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到RAG、MCP、Model Context Protocol等线索，方法提及 9 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。数据集或 Benchmark 层面出现SWE-bench等信号，累计提及 1 次，可作为判断研究评测侧是否跟进的重要线索。机构与账号层面，相关信号涉及Yuvrajsoni7、prakratisingh1108-hash、thom-heinrich、OpenAI、cachekernel2、pingdotgg、superdesk-one、gwevans，累计提及 14 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察agents、multi-agent、context、agent、llm、your、framework、code等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.7。",
+          "signal_takeaways": [
+            "总体判断：Memory 本轮由论文 0 条、GitHub 项目 13 个共同构成观测基础，当前强度为“强趋势震荡”（M5.0）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向RAG、MCP、Model Context Protocol、SWE-bench、agents、multi-agent等线索，代表条目包括masonzhou848/agno-agents、Yuvrajsoni7/EmoraAi、prakratisingh1108-hash/VisionVoyagars、thom-heinrich/piratecontextprotocol，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 13 个 GitHub 项目，24 小时 star 增量约 2205，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 9 次、数据集/Benchmark 相关提及 1 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及Yuvrajsoni7、prakratisingh1108-hash、thom-heinrich、OpenAI、cachekernel2、pingdotgg，累计提及 14 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 8 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察agents、multi-agent、context、agent、llm、your、framework、code是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "masonzhou848/agno-agents",
+                "url": "https://github.com/masonzhou848/agno-agents",
+                "source": "github",
+                "reason": "命中 memory，匹配分 0.35，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "Yuvrajsoni7/EmoraAi",
+                "url": "https://github.com/Yuvrajsoni7/EmoraAi",
+                "source": "github",
+                "reason": "命中 memory，匹配分 0.28，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "prakratisingh1108-hash/VisionVoyagars",
+                "url": "https://github.com/prakratisingh1108-hash/VisionVoyagars",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "thom-heinrich/piratecontextprotocol",
+                "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "cachekernel2/openai-agents-sdk",
+                "url": "https://github.com/cachekernel2/openai-agents-sdk",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "pingdotgg/t3os",
+                "url": "https://github.com/pingdotgg/t3os",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "superdesk-one/superdesk",
+                "url": "https://github.com/superdesk-one/superdesk",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "gwevans/skills",
+                "url": "https://github.com/gwevans/skills",
+                "source": "github",
+                "reason": "匹配分 0.07，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "Cli-red/autogen",
+                "url": "https://github.com/Cli-red/autogen",
+                "source": "github",
+                "reason": "关联到该热点的原始信号链接。"
+              },
+              {
+                "title": "Jtarasov78/baml-boundary",
+                "url": "https://github.com/Jtarasov78/baml-boundary",
+                "source": "github",
+                "reason": "关联到该热点的原始信号链接。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "masonzhou848/agno-agents",
+              "source_url": "https://github.com/masonzhou848/agno-agents",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.35,
+              "matched_terms": [
+                "memory"
+              ],
+              "why_included": "命中 memory，匹配分 0.35，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "Yuvrajsoni7/EmoraAi",
+              "source_url": "https://github.com/Yuvrajsoni7/EmoraAi",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.28,
+              "matched_terms": [
+                "memory"
+              ],
+              "why_included": "命中 memory，匹配分 0.28，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "prakratisingh1108-hash/VisionVoyagars",
+              "source_url": "https://github.com/prakratisingh1108-hash/VisionVoyagars",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "thom-heinrich/piratecontextprotocol",
+              "source_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "cachekernel2/openai-agents-sdk",
+              "source_url": "https://github.com/cachekernel2/openai-agents-sdk",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "pingdotgg/t3os",
+              "source_url": "https://github.com/pingdotgg/t3os",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "superdesk-one/superdesk",
+              "source_url": "https://github.com/superdesk-one/superdesk",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "gwevans/skills",
+              "source_url": "https://github.com/gwevans/skills",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.07,
+              "matched_terms": [],
+              "why_included": "匹配分 0.07，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 13 个。",
+            "focus_terms": [
+              "RAG",
+              "MCP",
+              "Model Context Protocol",
+              "SWE-bench",
+              "agents",
+              "multi-agent",
+              "context",
+              "agent"
+            ],
+            "representative_titles": [
+              "masonzhou848/agno-agents",
+              "Yuvrajsoni7/EmoraAi",
+              "prakratisingh1108-hash/VisionVoyagars",
+              "thom-heinrich/piratecontextprotocol",
+              "cachekernel2/openai-agents-sdk"
+            ],
+            "related_institutions": [
+              "Yuvrajsoni7",
+              "prakratisingh1108-hash",
+              "thom-heinrich",
+              "OpenAI",
+              "cachekernel2",
+              "pingdotgg",
+              "superdesk-one",
+              "gwevans"
+            ],
+            "paper_count": 0,
+            "repo_count": 13,
+            "github_star_delta": 2205,
+            "method_mentions": 9,
+            "dataset_mentions": 1,
+            "institution_mentions": 14
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-27T13"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-27T13:26:48.576668+00:00",
+      "dedupe_key": "trend:Memory:2026-12-27:强趋势震荡",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
+    },
+    {
+      "event_type": "hotspot",
+      "topic": "Vision-Language-Action Model",
+      "magnitude": 4.06,
+      "severity_label": "疑似爆发",
+      "payload_json": {
+        "hotspot": {
+          "topic": "Vision-Language-Action Model",
+          "title": "Vision-Language-Action Model 出现疑似爆发",
+          "magnitude": 4.06,
+          "severity_label": "疑似爆发",
+          "summary": "Vision-Language-Action Model 在当前窗口内出现 0 条论文信号和 5 个 GitHub 项目信号，来源覆盖 repo，系统判定为疑似爆发。",
+          "calculation_summary": "magnitude=4.06，burst=3.424，growth_rate=-0.955，z_score=-7.563，cross_source=0.5。",
+          "key_drivers": [
+            "GitHub 项目 5 个",
+            "24h star 增量 57",
+            "方法提及：VLA",
+            "数据集/Benchmark：LIBERO",
+            "机构集中：wikieden, dyno-lang, AYproject"
+          ],
+          "metrics": {
+            "current_1h_count": 5,
+            "current_24h_count": 5,
+            "current_72h_count": 5,
+            "current_7d_count": 5,
+            "baseline_daily_avg_30d": 132.679,
+            "baseline_daily_std_30d": 15.881,
+            "baseline_72h_avg_30d": 398.038,
+            "growth_rate": -0.955,
+            "z_score": -7.563,
+            "paper_burst_score": 0.0,
+            "github_signal_score": 2.627,
+            "source_diversity_score": 0.5,
+            "cross_source_confirmation_score": 0.5,
+            "institution_concentration_score": 0.2,
+            "institution_signal_score": 0.389,
+            "dataset_signal_score": 0.416,
+            "method_signal_score": 0.381,
+            "cold_revival_score": 0.0,
+            "paper_count": 0,
+            "repo_count": 5,
+            "github_star_delta": 57,
+            "method_mentions": 1,
+            "dataset_mentions": 1,
+            "institution_mentions": 5,
+            "burst_score": 3.424,
+            "low_history_confidence": false,
+            "magnitude": 4.06
+          },
+          "evidence": [
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "wikieden/EmbodiedRT",
+              "source_url": "https://github.com/wikieden/EmbodiedRT",
+              "published_at": "2026-12-20T10:50:42Z",
+              "match_score": 0.417,
+              "matched_keywords": [
+                "VLA"
+              ],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "SuhZhang/AsyncRUA",
+              "source_url": "https://github.com/SuhZhang/AsyncRUA",
+              "published_at": "2026-12-21T16:41:39Z",
+              "match_score": 0.267,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": [
+                "LIBERO"
+              ]
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "dyno-lang/dyno",
+              "source_url": "https://github.com/dyno-lang/dyno",
+              "published_at": "2026-12-24T13:57:27Z",
+              "match_score": 0.083,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "AYproject/XIAO-Robot-Lab",
+              "source_url": "https://github.com/AYproject/XIAO-Robot-Lab",
+              "published_at": "2026-12-25T05:40:22Z",
+              "match_score": 0.083,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            },
+            {
+              "source_type": "repo",
+              "source_name": "github",
+              "title": "DeLin1001/RUADive",
+              "source_url": "https://github.com/DeLin1001/RUADive",
+              "published_at": "2026-12-20T07:28:25Z",
+              "match_score": 0.083,
+              "matched_keywords": [],
+              "matched_methods": [],
+              "matched_datasets": []
+            }
+          ],
+          "source_urls": [
+            "https://github.com/AYproject/XIAO-Robot-Lab",
+            "https://github.com/DeLin1001/RUADive",
+            "https://github.com/SuhZhang/AsyncRUA",
+            "https://github.com/dyno-lang/dyno",
+            "https://github.com/wikieden/EmbodiedRT"
+          ],
+          "related_methods": [
+            "VLA"
+          ],
+          "related_datasets": [
+            "LIBERO"
+          ],
+          "related_institutions": [
+            "wikieden",
+            "dyno-lang",
+            "AYproject",
+            "DeLin1001",
+            "SuhZhang"
+          ],
+          "suggested_watch_keywords": [
+            "robotics",
+            "robot",
+            "vla",
+            "wikieden",
+            "embodiedrt",
+            "rust-first",
+            "deterministic",
+            "inference"
+          ],
+          "confidence": 0.67,
+          "caveats": [],
+          "tags": [
+            "GitHub 暴涨",
+            "方法扩散",
+            "Benchmark 爆发",
+            "数据集升温",
+            "机构集中",
+            "开源驱动",
+            "Watchlist 命中"
+          ],
+          "push_recommended": true,
+          "dedupe_key": "trend:Vision-Language-Action Model:2026-12-27:疑似爆发",
+          "evidence_json_string": "[{\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"wikieden/EmbodiedRT\", \"source_url\": \"https://github.com/wikieden/EmbodiedRT\", \"published_at\": \"2026-12-20T10:50:42Z\", \"match_score\": 0.417, \"matched_keywords\": [\"VLA\"], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"SuhZhang/AsyncRUA\", \"source_url\": \"https://github.com/SuhZhang/AsyncRUA\", \"published_at\": \"2026-12-21T16:41:39Z\", \"match_score\": 0.267, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": [\"LIBERO\"]}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"dyno-lang/dyno\", \"source_url\": \"https://github.com/dyno-lang/dyno\", \"published_at\": \"2026-12-24T13:57:27Z\", \"match_score\": 0.083, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"AYproject/XIAO-Robot-Lab\", \"source_url\": \"https://github.com/AYproject/XIAO-Robot-Lab\", \"published_at\": \"2026-12-25T05:40:22Z\", \"match_score\": 0.083, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}, {\"source_type\": \"repo\", \"source_name\": \"github\", \"title\": \"DeLin1001/RUADive\", \"source_url\": \"https://github.com/DeLin1001/RUADive\", \"published_at\": \"2026-12-20T07:28:25Z\", \"match_score\": 0.083, \"matched_keywords\": [], \"matched_methods\": [], \"matched_datasets\": []}]",
+          "curated_summary": "本次抓取围绕「Vision-Language-Action Model」相关公开信号进行汇总，系统将其判定为“疑似爆发”（M4.1）。从抓取目标看，当前信号主要来自开源项目，当前窗口内捕获到GitHub 项目 5 个。代表性目标包括wikieden/EmbodiedRT、SuhZhang/AsyncRUA、dyno-lang/dyno、AYproject/XIAO-Robot-Lab、DeLin1001/RUADive等，它们构成了本轮判断的主要证据链；代表性证据覆盖repo 5 条。开源侧 24 小时 star 增量约为 57，说明该方向至少在短期工程关注度上出现了可观察的聚集。方法层面，抓取内容集中关联到VLA等线索，方法提及 1 次，反映出该热点并非单一项目噪声，而是与具体技术路径或工具范式相连。数据集或 Benchmark 层面出现LIBERO等信号，累计提及 1 次，可作为判断研究评测侧是否跟进的重要线索。机构与账号层面，相关信号涉及wikieden、dyno-lang、AYproject、DeLin1001、SuhZhang，累计提及 5 次，提示该热点可能存在机构发布、开发者群体或生态账号的集中活动。后续应重点观察robotics、robot、vla、wikieden、embodiedrt、rust-first、deterministic、inference等词是否继续在论文、repo 和项目描述中同时出现。当前置信度为 0.7。",
+          "signal_takeaways": [
+            "总体判断：Vision-Language-Action Model 本轮由论文 0 条、GitHub 项目 5 个共同构成观测基础，当前强度为“疑似爆发”（M4.1）。这说明系统捕获到的不是孤立条目，而是一组围绕同一方向聚合的公开信号。",
+            "内容重点：抓取到的多个目标集中指向VLA、LIBERO、robotics、robot、wikieden、embodiedrt等线索，代表条目包括wikieden/EmbodiedRT、SuhZhang/AsyncRUA、dyno-lang/dyno、AYproject/XIAO-Robot-Lab，说明该热点已经从关键词命中延伸到具体项目、论文或工具对象。",
+            "工程侧归纳：本轮包含 5 个 GitHub 项目，24 小时 star 增量约 57，说明该方向在开源生态中已出现可量化的短期关注度。",
+            "研究侧归纳：虽然论文条目不足，但方法相关提及 1 次、数据集/Benchmark 相关提及 1 次，说明仍有研究线索值得跟踪。",
+            "机构与账号归纳：相关信号涉及wikieden、dyno-lang、AYproject、DeLin1001、SuhZhang，累计提及 5 次。该信息更适合作为生态活跃度线索，不宜直接解释为机构正式战略判断。",
+            "证据链归纳：代表性证据覆盖 repo 5 条。下方信号链接保留原始来源，便于回看每个判断所依据的项目、论文或网页。",
+            "观察建议：后续重点观察robotics、robot、vla、wikieden、embodiedrt、rust-first、deterministic、inference是否继续出现。如果后续 3-7 天仍能同时看到项目、论文、方法词或机构账号信号，该热点的趋势可信度才会进一步提高。"
+          ],
+          "source_link_groups": {
+            "代表项目": [
+              {
+                "title": "wikieden/EmbodiedRT",
+                "url": "https://github.com/wikieden/EmbodiedRT",
+                "source": "github",
+                "reason": "命中 VLA，匹配分 0.417，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "SuhZhang/AsyncRUA",
+                "url": "https://github.com/SuhZhang/AsyncRUA",
+                "source": "github",
+                "reason": "命中 LIBERO，匹配分 0.267，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "dyno-lang/dyno",
+                "url": "https://github.com/dyno-lang/dyno",
+                "source": "github",
+                "reason": "匹配分 0.083，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "AYproject/XIAO-Robot-Lab",
+                "url": "https://github.com/AYproject/XIAO-Robot-Lab",
+                "source": "github",
+                "reason": "匹配分 0.083，因此被纳入本轮代表性证据。"
+              },
+              {
+                "title": "DeLin1001/RUADive",
+                "url": "https://github.com/DeLin1001/RUADive",
+                "source": "github",
+                "reason": "匹配分 0.083，因此被纳入本轮代表性证据。"
+              }
+            ]
+          },
+          "evidence_digest": [
+            {
+              "title": "wikieden/EmbodiedRT",
+              "source_url": "https://github.com/wikieden/EmbodiedRT",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.417,
+              "matched_terms": [
+                "VLA"
+              ],
+              "why_included": "命中 VLA，匹配分 0.417，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "SuhZhang/AsyncRUA",
+              "source_url": "https://github.com/SuhZhang/AsyncRUA",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.267,
+              "matched_terms": [
+                "LIBERO"
+              ],
+              "why_included": "命中 LIBERO，匹配分 0.267，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "dyno-lang/dyno",
+              "source_url": "https://github.com/dyno-lang/dyno",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.083,
+              "matched_terms": [],
+              "why_included": "匹配分 0.083，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "AYproject/XIAO-Robot-Lab",
+              "source_url": "https://github.com/AYproject/XIAO-Robot-Lab",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.083,
+              "matched_terms": [],
+              "why_included": "匹配分 0.083，因此被纳入本轮代表性证据。"
+            },
+            {
+              "title": "DeLin1001/RUADive",
+              "source_url": "https://github.com/DeLin1001/RUADive",
+              "source_type": "repo",
+              "source_name": "github",
+              "match_score": 0.083,
+              "matched_terms": [],
+              "why_included": "匹配分 0.083，因此被纳入本轮代表性证据。"
+            }
+          ],
+          "signal_focus": {
+            "dominant_source": "开源项目",
+            "source_mix": "当前窗口内捕获到GitHub 项目 5 个。",
+            "focus_terms": [
+              "VLA",
+              "LIBERO",
+              "robotics",
+              "robot",
+              "wikieden",
+              "embodiedrt",
+              "rust-first",
+              "deterministic"
+            ],
+            "representative_titles": [
+              "wikieden/EmbodiedRT",
+              "SuhZhang/AsyncRUA",
+              "dyno-lang/dyno",
+              "AYproject/XIAO-Robot-Lab",
+              "DeLin1001/RUADive"
+            ],
+            "related_institutions": [
+              "wikieden",
+              "dyno-lang",
+              "AYproject",
+              "DeLin1001",
+              "SuhZhang"
+            ],
+            "paper_count": 0,
+            "repo_count": 5,
+            "github_star_delta": 57,
+            "method_mentions": 1,
+            "dataset_mentions": 1,
+            "institution_mentions": 5
+          },
+          "curation_method": "deterministic_natural_language_v2"
+        },
+        "snapshot_hour": "2026-12-27T13"
+      },
+      "pushed_channels": [],
+      "pushed_at": "2026-12-27T13:26:48.576668+00:00",
+      "dedupe_key": "trend:Vision-Language-Action Model:2026-12-27:疑似爆发",
+      "results": [
+        {
+          "channel": "telegram",
+          "skipped": true,
+          "reason": "Telegram env not configured"
+        },
+        {
+          "channel": "email",
+          "skipped": true,
+          "reason": "SMTP env not configured"
+        },
+        {
+          "channel": "webhook",
+          "skipped": true,
+          "reason": "PUSH_WEBHOOK_URL not configured"
+        }
+      ]
     }
   ]
 }
