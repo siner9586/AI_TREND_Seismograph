@@ -11,6 +11,7 @@ from trend_seismograph.analytics.github_growth import apply_star_deltas, save_re
 from trend_seismograph.analytics.scoring import enrich_items
 from trend_seismograph.analytics.watchlist import detect_watchlist_hits
 from trend_seismograph.config import AppConfig
+from trend_seismograph.fetchers.arxiv import arxiv_coverage_warning
 from trend_seismograph.reports.curation import enrich_signal_curation
 from trend_seismograph.reports.hourly import fetch_sources
 from trend_seismograph.reports.markdown import render_daily_markdown
@@ -232,6 +233,9 @@ def confidence_summary(signals: list[dict[str, Any]]) -> dict[str, Any]:
 
 def caveats_for_daily(results, items: list[dict[str, Any]], history: list[dict[str, Any]]) -> list[str]:
     notes = []
+    coverage_warning = arxiv_coverage_warning([result.status() for result in results])
+    if coverage_warning:
+        notes.append(coverage_warning)
     failed = [result.source_name for result in results if not result.ok]
     if failed:
         notes.append(f"以下来源失败或部分失败：{', '.join(failed)}。")

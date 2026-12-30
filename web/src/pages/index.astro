@@ -1,4 +1,5 @@
 ---
+import PaperCoverage from "../components/PaperCoverage.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import HeroPulsePanel from "../components/HeroPulsePanel.astro";
 import SectionHeader from "../components/SectionHeader.astro";
@@ -58,6 +59,9 @@ function dominantSourceFor(trend: any) {
       <p>所有总结来自结构化字段的确定性呈现，不调用大模型生成。</p>
     </div>
   </section>
+
+  <PaperCoverage sources={report?.raw_sources_summary?.source_status || []} label="最新日报" />
+  <PaperCoverage sources={hourly?.source_status || []} label="最新小时" />
 
   <SectionHeader
     eyebrow="Pulse Radar"

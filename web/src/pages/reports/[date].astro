@@ -1,4 +1,5 @@
 ---
+import PaperCoverage from "../../components/PaperCoverage.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TrendCard from "../../components/TrendCard.astro";
 import GithubSurgeCard from "../../components/GithubSurgeCard.astro";
@@ -22,6 +23,8 @@ const { report } = Astro.props;
     <div class="panel metric"><div class="value">{report.total_topics_tracked}</div><div class="label">跟踪方向</div></div>
     <div class="panel metric"><div class="value">M{report.max_magnitude}</div><div class="label">最高震级</div></div>
   </section>
+
+  <PaperCoverage sources={report?.raw_sources_summary?.source_status || []} label="本日报" />
 
   <h2>趋势异常</h2>
   <section class="grid cols-2">

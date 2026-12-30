@@ -22,7 +22,8 @@ class ArxivFetcher(BaseFetcher):
         fetched_at = datetime.now(UTC).isoformat()
         try:
             parts = [f"cat:{category}" for category in categories]
-            search_query = "+OR+".join(parts)
+            # Requests encodes params itself; literal plus signs would become %2B.
+            search_query = " OR ".join(parts)
             params = {
                 "search_query": search_query,
                 "sortBy": "submittedDate",
@@ -32,8 +33,12 @@ class ArxivFetcher(BaseFetcher):
             }
             text = self.get_text("https://export.arxiv.org/api/query", params=params)
             root = ET.fromstring(text)
+            if root.tag != f"{ATOM}feed":
+                raise ValueError("Invalid arXiv Atom feed")
             items: list[dict[str, Any]] = []
             for entry in root.findall(f"{ATOM}entry"):
+                if "/api/errors" in text_of(entry, f"{ATOM}id"):
+                    raise ValueError(f"arXiv API error: {text_of(entry, f'{ATOM}summary')}")
                 item = self._entry_to_item(entry, fetched_at=fetched_at)
                 published = parse_datetime(item.get("published_at"))
                 updated = parse_datetime(item.get("updated_at"))
@@ -110,3 +115,10 @@ def parse_datetime(value: str | None) -> datetime | None:
 
 def arxiv_enabled_from_env() -> bool:
     return os.getenv("DISABLE_ARXIV", "").lower() not in {"1", "true", "yes"}
+
+
+def arxiv_coverage_warning(source_status: list[dict[str, Any]]) -> str | None:
+    """Warn about missing paper evidence without treating a valid empty feed as a failure."""
+    if any(status.get("source_name") == "arxiv" and status.get("items") == 0 for status in source_status):
+        return "arXiv 本次未采集到论文，论文信号覆盖不足；GitHub 单源信号不能视为论文与开源项目的交叉验证。"
+    return None

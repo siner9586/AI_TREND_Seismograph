@@ -1,0 +1,9 @@
+---
+const { sources = [], label = "当前窗口" } = Astro.props;
+const missing = sources.some((source: any) => source.source_name === "arxiv" && source.items === 0);
+---
+{missing && (
+  <p class="caveat-box" role="status">
+    {label}：arXiv 未采集到论文，论文信号覆盖不足；GitHub 单源信号不能视为论文与开源项目的交叉验证。
+  </p>
+)}

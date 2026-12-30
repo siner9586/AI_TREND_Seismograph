@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from trend_seismograph.fetchers.arxiv import arxiv_coverage_warning
 from trend_seismograph.storage.file_store import FileStore, read_json
 from trend_seismograph.storage.schema import validate_hotspot_schema, validate_report_schema
 
@@ -40,6 +41,9 @@ def qa_daily(data_dir: Path, date: str) -> QAResult:
     source_status = report.get("raw_sources_summary", {}).get("source_status", [])
     if not source_status:
         errors.append("source_status is missing")
+    coverage_warning = arxiv_coverage_warning(source_status or [])
+    if coverage_warning:
+        warnings.append(coverage_warning)
     if contains_mock(report):
         errors.append("report appears to contain mock/test data marker")
     return QAResult(not errors, errors, warnings)
@@ -58,8 +62,12 @@ def qa_hourly(data_dir: Path, hour: str) -> QAResult:
     latest = read_json(data_dir / "hotspots" / "latest.json", {})
     if latest.get("snapshot_hour") != hour:
         warnings.append("hotspots/latest.json does not point to requested hour")
-    if not snapshot.get("source_status"):
+    source_status = snapshot.get("source_status") or []
+    if not source_status:
         errors.append("source_status is missing")
+    coverage_warning = arxiv_coverage_warning(source_status)
+    if coverage_warning:
+        warnings.append(coverage_warning)
     if contains_mock(snapshot):
         errors.append("hourly snapshot appears to contain mock/test data marker")
     return QAResult(not errors, errors, warnings)

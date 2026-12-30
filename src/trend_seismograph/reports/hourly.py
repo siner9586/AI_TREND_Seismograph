@@ -10,7 +10,7 @@ from trend_seismograph.analytics.github_growth import apply_star_deltas, save_re
 from trend_seismograph.analytics.scoring import enrich_items
 from trend_seismograph.analytics.watchlist import detect_watchlist_hits
 from trend_seismograph.config import AppConfig
-from trend_seismograph.fetchers.arxiv import ArxivFetcher
+from trend_seismograph.fetchers.arxiv import ArxivFetcher, arxiv_coverage_warning
 from trend_seismograph.fetchers.github import GitHubFetcher
 from trend_seismograph.reports.curation import enrich_signals_curation
 from trend_seismograph.storage.file_store import FileStore
@@ -146,6 +146,9 @@ def burst_terms(signals: list[dict[str, Any]], field: str) -> list[dict[str, Any
 
 def caveats_for_run(results, items: list[dict[str, Any]]) -> list[str]:
     notes = []
+    coverage_warning = arxiv_coverage_warning([result.status() for result in results])
+    if coverage_warning:
+        notes.append(coverage_warning)
     failed = [result.source_name for result in results if not result.ok]
     if failed:
         notes.append(f"以下来源失败或部分失败：{', '.join(failed)}。")
