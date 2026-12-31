@@ -1,5 +1,5 @@
 {
-  "window": "2026-12-31T09",
+  "window": "2026-12-31T17",
   "nodes": [
     {
       "id": "agents",
@@ -12,13 +12,13 @@
       "id": "model-context-protocol",
       "label": "Model Context Protocol",
       "type": "topic",
-      "count": 22,
-      "weight": 0.75
+      "count": 21,
+      "weight": 0.725
     },
     {
       "id": "rag",
       "label": "RAG",
-      "type": "method",
+      "type": "topic",
       "count": 15,
       "weight": 0.575
     },
@@ -51,6 +51,13 @@
       "weight": 0.475
     },
     {
+      "id": "tool-use",
+      "label": "Tool Use",
+      "type": "topic",
+      "count": 11,
+      "weight": 0.475
+    },
+    {
       "id": "edge-ai",
       "label": "Edge AI",
       "type": "topic",
@@ -60,13 +67,6 @@
     {
       "id": "evaluation",
       "label": "Evaluation",
-      "type": "topic",
-      "count": 10,
-      "weight": 0.45
-    },
-    {
-      "id": "tool-use",
-      "label": "Tool Use",
       "type": "topic",
       "count": 10,
       "weight": 0.45
@@ -149,13 +149,6 @@
       "weight": 0.35
     },
     {
-      "id": "mcp",
-      "label": "MCP",
-      "type": "method",
-      "count": 6,
-      "weight": 0.35
-    },
-    {
       "id": "human",
       "label": "human",
       "type": "keyword",
@@ -198,13 +191,6 @@
       "weight": 0.325
     },
     {
-      "id": "multi-agent",
-      "label": "Multi-Agent",
-      "type": "topic",
-      "count": 5,
-      "weight": 0.325
-    },
-    {
       "id": "are",
       "label": "are",
       "type": "keyword",
@@ -238,6 +224,20 @@
       "type": "keyword",
       "count": 5,
       "weight": 0.325
+    },
+    {
+      "id": "mcp",
+      "label": "MCP",
+      "type": "method",
+      "count": 5,
+      "weight": 0.325
+    },
+    {
+      "id": "multi-agent",
+      "label": "Multi-Agent",
+      "type": "topic",
+      "count": 4,
+      "weight": 0.3
     },
     {
       "id": "online",
@@ -426,595 +426,595 @@
     {
       "source": "agents",
       "target": "model-context-protocol",
-      "cooccurrence_count": 21,
+      "cooccurrence_count": 20,
       "weight": 1.0,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "agent",
       "cooccurrence_count": 11,
-      "weight": 0.524,
+      "weight": 0.55,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "tool-use",
+      "cooccurrence_count": 10,
+      "weight": 0.5,
+      "windows": [
+        "2026-12-31T17"
       ]
     },
     {
       "source": "reasoning",
       "target": "test-time-scaling",
       "cooccurrence_count": 9,
-      "weight": 0.429,
+      "weight": 0.45,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
-      "source": "agents",
+      "source": "model-context-protocol",
       "target": "tool-use",
       "cooccurrence_count": 9,
-      "weight": 0.429,
+      "weight": 0.45,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "agents",
       "cooccurrence_count": 8,
-      "weight": 0.381,
+      "weight": 0.4,
       "windows": [
-        "2026-12-31T09"
-      ]
-    },
-    {
-      "source": "model-context-protocol",
-      "target": "tool-use",
-      "cooccurrence_count": 8,
-      "weight": 0.381,
-      "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "rag",
       "cooccurrence_count": 8,
-      "weight": 0.381,
+      "weight": 0.4,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "ai-coding",
       "target": "agents",
       "cooccurrence_count": 7,
-      "weight": 0.333,
+      "weight": 0.35,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "rag",
       "target": "rag",
       "cooccurrence_count": 7,
-      "weight": 0.333,
+      "weight": 0.35,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "robotics",
       "target": "world-model",
       "cooccurrence_count": 6,
-      "weight": 0.286,
+      "weight": 0.3,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "embodied-ai",
       "target": "world-model",
       "cooccurrence_count": 6,
-      "weight": 0.286,
+      "weight": 0.3,
       "windows": [
-        "2026-12-31T09"
-      ]
-    },
-    {
-      "source": "mcp",
-      "target": "model-context-protocol",
-      "cooccurrence_count": 6,
-      "weight": 0.286,
-      "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "rag",
       "cooccurrence_count": 6,
-      "weight": 0.286,
+      "weight": 0.3,
       "windows": [
-        "2026-12-31T09"
-      ]
-    },
-    {
-      "source": "agents",
-      "target": "multi-agent",
-      "cooccurrence_count": 5,
-      "weight": 0.238,
-      "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "benchmark",
       "target": "evaluation",
       "cooccurrence_count": 5,
-      "weight": 0.238,
+      "weight": 0.25,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "memory",
       "target": "memory",
       "cooccurrence_count": 5,
-      "weight": 0.238,
+      "weight": 0.25,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "benchmark",
       "cooccurrence_count": 5,
-      "weight": 0.238,
+      "weight": 0.25,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "agents",
       "cooccurrence_count": 5,
-      "weight": 0.238,
+      "weight": 0.25,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
-      "source": "agents",
-      "target": "mcp",
+      "source": "mcp",
+      "target": "model-context-protocol",
       "cooccurrence_count": 5,
-      "weight": 0.238,
+      "weight": 0.25,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "3d-generation",
       "target": "video-generation",
       "cooccurrence_count": 4,
-      "weight": 0.19,
+      "weight": 0.2,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "multi-agent",
+      "cooccurrence_count": 4,
+      "weight": 0.2,
+      "windows": [
+        "2026-12-31T17"
       ]
     },
     {
       "source": "model-context-protocol",
       "target": "agent",
       "cooccurrence_count": 4,
-      "weight": 0.19,
+      "weight": 0.2,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "ai-coding",
       "target": "model-context-protocol",
       "cooccurrence_count": 4,
-      "weight": 0.19,
+      "weight": 0.2,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "artificial",
       "target": "intelligence",
       "cooccurrence_count": 4,
-      "weight": 0.19,
+      "weight": 0.2,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
+      ]
+    },
+    {
+      "source": "agents",
+      "target": "mcp",
+      "cooccurrence_count": 4,
+      "weight": 0.2,
+      "windows": [
+        "2026-12-31T17"
       ]
     },
     {
       "source": "mcp",
       "target": "rag",
       "cooccurrence_count": 4,
-      "weight": 0.19,
+      "weight": 0.2,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "rag",
       "target": "llm",
       "cooccurrence_count": 4,
-      "weight": 0.19,
+      "weight": 0.2,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "embodied-ai",
       "target": "robotics",
       "cooccurrence_count": 4,
-      "weight": 0.19,
+      "weight": 0.2,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "can",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "edge-ai",
       "target": "can",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "video-generation",
       "target": "streaming",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "all",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "reinforcement-learning",
       "target": "world-model",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "3d-generation",
       "target": "generation",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "reinforcement-learning",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "task",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "video-generation",
       "target": "generation",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "ai-coding",
       "target": "agents",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "edge-ai",
       "target": "methods",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "benchmark",
       "target": "multimodal",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "llm",
       "cooccurrence_count": 3,
-      "weight": 0.143,
+      "weight": 0.15,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "world-model",
       "target": "task",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "edge-ai",
       "target": "across",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "edge-ai",
       "target": "calibration",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "edge-ai",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "3d-generation",
       "target": "streaming",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "agentic",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agentic",
       "target": "all",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "graph",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "online",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "reasoning",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "multi-agent",
       "target": "all",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "reasoning",
       "target": "online",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "benchmark",
       "target": "image",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "reasoning",
       "target": "mean",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "financial-ai",
       "target": "calibration",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "alignment",
       "target": "all",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "alignment",
       "target": "edge-ai",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "multimodal",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "one",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "world-model",
       "target": "all",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "multimodal",
       "target": "image",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "multimodal",
       "target": "world-model",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "are",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "agents",
       "target": "evaluation",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "reinforcement-learning",
       "target": "are",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "alignment",
       "target": "llm-security",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     },
     {
       "source": "edge-ai",
       "target": "financial-ai",
       "cooccurrence_count": 2,
-      "weight": 0.095,
+      "weight": 0.1,
       "windows": [
-        "2026-12-31T09"
+        "2026-12-31T17"
       ]
     }
   ]
